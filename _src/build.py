@@ -17,10 +17,13 @@ COMMON_CSS = """
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}a{color:inherit}button{font:inherit}
 .demo{position:relative;z-index:70;background:#111;color:#eee;font:500 12.5px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px}.demo a{color:#fff;font-weight:700}
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
 .fab svg{width:30px;height:30px;fill:#fff}
 html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}html.js .rv.in{opacity:1;transform:none}
 @media(max-width:900px){.fab{bottom:86px}}
+::selection{background:var(--sel);color:var(--self)}:focus-visible{outline:2px solid var(--sel);outline-offset:3px}html{accent-color:var(--sel);caret-color:var(--sel)}
+.ic{width:1.05em;height:1.05em;vertical-align:-.15em;margin-right:.45em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}}
 """
 FAB = '<a class="fab" href="https://wa.me/{WA}" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>'
 CALC_JS = r"""<script>
@@ -76,6 +79,13 @@ for f in sorted(os.listdir(SRC)):
     h = (h.replace("{{COMMON_CSS}}", COMMON_CSS).replace("{{FAB}}", FAB.replace("{WA}", wa))
           .replace("{{CALC_JS}}", CALC_JS).replace("{{QR}}", qr_block(url))
           .replace("{{DEMO}}", '<div class="demo">Сайт-пример от веб-студии ESPADA. Цены условные, отзывы настоящие (Google Карты) — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>'))
+    IC={"📍 ":'<svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+        "🕘 ":'<svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+        "📞 ":'<svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>'}
+    head, sep, tail = h.partition("<!--phone-qr-->")
+    for k, v in IC.items(): head = head.replace(k, v)
+    head = re.sub("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\uFE0F\u200D]", "", head)
+    h = head + sep + tail
     assert "{{" not in h, slug
     open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8").write(h)
     print("ok", slug)
