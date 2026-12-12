@@ -1,0 +1,5 @@
+Фото: Unsplash (unsplash.com/license)
+hero: https://unsplash.com/photos/photo-1604654894610-df63bc536371
+g1: https://unsplash.com/photos/photo-1560066984-138dadb4c035
+g2: https://unsplash.com/photos/photo-1487412947147-5cebf100ffc2
+g3: https://unsplash.com/photos/photo-1522337360788-8b13dee7a37e
