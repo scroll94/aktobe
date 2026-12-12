@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Ходовка · СТО · Актобе</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>{{COMMON_CSS}}
+:root{--y:#E6FF2B;--bk:#0B0B0C;--g:#17181A;--mut:#8D9096}
+body{background:var(--bk);color:#F2F2F2;font:400 16px/1.6 Inter,sans-serif}
+.an{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.88;margin:0}
+.wrap{width:min(1240px,100% - 32px);margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:5}
+.logo{font:24px Anton;text-decoration:none;letter-spacing:.04em}.logo b{color:var(--y);font-weight:400}
+.nl{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}.nl a{text-decoration:none;color:var(--mut)}.nl a:hover{color:var(--y)}
+.y{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;background:var(--y);color:var(--bk);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%)}
+.o{background:none;color:#fff;border:1.5px solid #333;clip-path:none}
+.hero{position:relative;min-height:calc(100vh - 40px);display:flex;flex-direction:column;overflow:hidden}
+.giant{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font-size:clamp(120px,24vw,380px);white-space:nowrap;color:#1B1C1F;z-index:0}
+.car{position:relative;z-index:2;width:min(980px,96%);margin:20px auto 0;aspect-ratio:16/8;border-radius:6px;overflow:hidden;mask-image:linear-gradient(#000 70%,transparent)}
+.car img{width:100%;height:100%;object-fit:cover;filter:contrast(1.1) saturate(.85)}
+.hb{position:relative;z-index:3;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;margin-top:-70px;padding-bottom:50px}
+.hb h1{font-size:clamp(48px,6vw,92px)}.hb h1 b{color:var(--y);font-weight:400}
+.hb p{color:#C9CBD0;font-size:17px;margin:0 0 24px}.hb .r{display:flex;gap:12px;flex-wrap:wrap}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #26272B;border-bottom:1px solid #26272B}
+.kpi div{padding:28px 22px;border-right:1px solid #26272B}.kpi div:last-child{border:0}.kpi b{display:block;font:56px Anton;color:var(--y);line-height:1}.kpi span{color:var(--mut);font-size:14px}
+section{padding:110px 0}
+.h2{font-size:clamp(48px,7vw,110px)}.h2 b{color:var(--y);font-weight:400}
+.lst{margin-top:50px;border-top:1px solid #26272B}
+.it{display:grid;grid-template-columns:90px 1fr 1.2fr 50px;gap:20px;align-items:center;padding:30px 8px;border-bottom:1px solid #26272B;transition:background .3s,padding .3s}
+.it:hover{background:var(--y);color:var(--bk);padding-left:22px}.it:hover p{color:var(--bk)}
+.it em{font:italic 800 18px Inter;color:var(--mut)}.it h3{font:44px Anton;text-transform:uppercase;margin:0}.it p{margin:0;color:var(--mut)}.it i{font-style:normal;font-size:28px;text-align:right}
+.calc{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;margin-top:50px}
+#cOpts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--g);border:1.5px solid #26272B;color:#fff;padding:20px;cursor:pointer;text-align:left;font-weight:600;transition:.2s}
+.chip small{font:22px Anton;color:var(--y)}.chip:hover{border-color:#555}.chip.on{border-color:var(--y);background:#1F2108}
+.pan{background:var(--y);color:var(--bk);padding:30px;align-self:start;clip-path:polygon(0 0,100% 0,100% 94%,90% 100%,0 100%)}
+.pan h3{margin:0;font:26px Anton;text-transform:uppercase}#cTot{font:70px Anton;line-height:1;margin:10px 0 6px}
+#cList{list-style:none;padding:0;margin:0 0 16px;font-size:14px;font-weight:600}#cList li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.15)}
+.pan input,.pan select{width:100%;height:52px;border:0;padding:0 14px;font:inherit;margin-bottom:10px;background:#fff}
+.pan .y{width:100%;background:var(--bk);color:var(--y);clip-path:none}
+.rws{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}
+.rws figure{margin:0;background:var(--g);padding:30px;border-left:4px solid var(--y)}.rws blockquote{margin:0 0 20px;font-size:18px}.rws figcaption{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:13px;color:var(--mut)}
+.st{color:var(--y);letter-spacing:4px;margin-bottom:14px}
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fc{background:var(--g);padding:48px}.fc p{font-size:18px;margin:8px 0;color:#C9CBD0}
+.mp{min-height:400px}.mp iframe{width:100%;height:100%;min-height:400px;border:0;filter:invert(.9) hue-rotate(180deg) grayscale(.3)}
+footer{padding:40px 0 120px;text-align:center;color:var(--mut);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.mbar{display:none}
+@media(max-width:900px){
+ .nl{display:none}.nav .y{display:none}.hero{min-height:auto}.giant{top:22%;font-size:34vw}.car{margin-top:40px}
+ .hb{grid-template-columns:1fr;margin-top:-30px;gap:10px}.kpi{grid-template-columns:1fr 1fr}.kpi div{border-bottom:1px solid #26272B}.kpi b{font-size:40px}
+ section{padding:70px 0}.it{grid-template-columns:44px 1fr;gap:6px 14px;padding:22px 4px}.it p{grid-column:2}.it i{display:none}.it h3{font-size:30px}
+ .calc,.ft,.rws{grid-template-columns:1fr}#cOpts{grid-template-columns:1fr}.fc{padding:30px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bk);border-top:1px solid #26272B}.mbar .y{flex:1;clip-path:none}
+}
+</style></head><body>
+{{DEMO}}
+<header class="hero"><div class="wrap"><nav class="nav"><a class="logo" href="#">ХОДОВ<b>КА</b></a><div class="nl"><a href="#srv">Услуги</a><a href="#calc">Цены</a><a href="#rev">Отзывы</a><a href="#addr">Адрес</a></div><a class="y" href="#calc">Записаться</a></nav></div>
+ <div class="giant an">ХОДОВКА</div>
+ <div class="car"><img src="img/g3.jpg" alt="Автомобиль на СТО «Ходовка»" fetchpriority="high"></div>
+ <div class="wrap hb"><h1 class="an">Ходовая, мотор<br>и электрика —<br><b>в одном месте</b></h1>
+  <div><p>Осмотр ходовой бесплатно. Свободный мастер есть почти всегда — запишитесь в WhatsApp, и машину примут сразу. Ул. Ломоносова, 17а.</p><div class="r"><a class="y" href="#calc">Записаться на осмотр</a><a class="y o" href="tel:+77029158594">Позвонить</a></div></div></div>
+</header>
+<div class="wrap kpi"><div><b>0 ₸</b><span>осмотр ходовой</span></div><div><b>90</b><span>отзывов на картах</span></div><div><b>3 в 1</b><span>ходовая, мотор, электрика</span></div><div><b>9–18</b><span>каждый день</span></div></div>
+
+<section id="srv"><div class="wrap"><h2 class="an h2 rv">Что <b>чиним</b></h2>
+ <div class="lst">
+  <div class="it rv"><em>01</em><h3>Ходовая</h3><p>Шаровые, рычаги, амортизаторы, сайлентблоки, рулевые тяги.</p><i>↗</i></div>
+  <div class="it rv"><em>02</em><h3>Двигатель</h3><p>Диагностика, замена масла, ремонт и обслуживание мотора.</p><i>↗</i></div>
+  <div class="it rv"><em>03</em><h3>Электрика</h3><p>Проводка, датчики, стартер, генератор, компьютерная диагностика.</p><i>↗</i></div>
+  <div class="it rv"><em>04</em><h3>Осмотр</h3><p>Бесплатно проверим ходовую и скажем, что менять в первую очередь.</p><i>↗</i></div>
+ </div></div></section>
+
+<section id="calc" style="padding-top:0"><div class="wrap"><h2 class="an h2 rv">Сколько <b>стоит</b>?</h2>
+ <div class="calc"><div id="cOpts"></div>
+  <div class="pan"><h3>Ваша смета</h3><div id="cTot">0 ₸</div><ul id="cList"></ul><input id="cName" placeholder="Имя и марка авто"><select id="cDay"></select><button class="y" id="cSend" type="button">Записаться в WhatsApp →</button><p style="font-size:13px;margin:10px 0 0">Точную цену мастер скажет после осмотра — до начала работ.</p></div>
+ </div></div></section>
+
+<section id="rev" style="padding-top:0"><div class="wrap"><h2 class="an h2 rv">Говорят <b>клиенты</b></h2>
+ <div class="rws">
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Хорошее СТО. Отличный специалист по ходовке, мотору и электричеству в одном лице.»</blockquote><figcaption>Олеся Успанова · Google Карты</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Персонал очень грамотный, все слесаря добросовестно исполняют свои обязанности. Приеду ещё раз!»</blockquote><figcaption>Askar Ametov · Google Карты</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Всегда есть свободные мастера, качественный осмотр авто.»</blockquote><figcaption>Алемжан Назаров · Google Карты</figcaption></figure>
+ </div></div></section>
+
+<section id="addr" style="padding-top:0"><div class="wrap ft">
+ <div class="fc rv"><h2 class="an h2" style="font-size:clamp(44px,5vw,80px)">Приезжайте</h2><p>📍 ул. Ломоносова, 17а, Актобе</p><p>🕘 9:00–18:00</p><p>📞 <a href="tel:+77029158594">+7 702 915 85 94</a></p><br><a class="y" href="https://wa.me/77029158594" target="_blank">Написать в WhatsApp</a></div>
+ <div class="mp rv"><iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2853249,57.2115571&z=16&output=embed"></iframe></div>
+</div></section>
+<footer>© 2026 СТО «Ходовка» · Актобе</footer>
+<div class="mbar"><a class="y" href="#calc">Записаться на осмотр</a></div>
+{{FAB}}
+<script type="application/json" id="cData">{"name":"Ходовка","wa":"77029158594","ask":"Нужно","fallback":"Хочу записаться на осмотр.","empty":"Отметьте работы слева","items":[["Осмотр ходовой",0],["Замена шаровой",6000],["Замена рычага",8000],["Амортизаторы (пара)",15000],["Сайлентблоки",12000],["Компьютерная диагностика",5000],["Ремонт электрики",8000],["Замена масла",4000]]}</script>
+{{CALC_JS}}
+{{QR}}
+</body></html>

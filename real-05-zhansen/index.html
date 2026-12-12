@@ -1,214 +1,138 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Стоматология «Жансен» — Актобе</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Manrope:wght@800&display=swap" rel="stylesheet">
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Стоматология «Жансен» · Актобе</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F8F8;--fg:#10272A;--card:#FFFFFF;--acc:#0E8C88;--acc2:#D9F0EE;--mut:rgba(0,0,0,.58);--line:rgba(0,0,0,.09);--on:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.logo,.fact b{font-family:"Manrope",serif;font-weight:800;letter-spacing:-.01em;line-height:1.1;margin:0}
-a{color:inherit}img{max-width:100%;display:block}
-.wrap{width:min(1160px,100% - 40px);margin:0 auto}
-.demo{background:var(--fg);color:var(--bg);font-size:13px;text-align:center;padding:8px 14px}
-.demo a{color:inherit;font-weight:700}
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
-.logo{font-size:22px;text-decoration:none}.logo small{display:block;font:600 11px/1 "Manrope";letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-top:4px}
-.links{display:flex;gap:26px;font-size:15px}.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1;color:var(--acc)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--acc);color:var(--on);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--acc)}
-.btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--line)}
-.nav .btn{min-height:44px;padding:0 20px;font-size:14px}
-.hero{padding:56px 0 40px}
-.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.tag{display:inline-block;padding:7px 14px;border-radius:99px;background:var(--acc2);color:var(--acc);font-weight:700;font-size:13px;margin-bottom:22px}
-.hero h1{font-size:clamp(40px,5.6vw,72px)}.hero h1 em{font-style:normal;color:var(--acc)}
-.hero p{font-size:19px;color:var(--mut);max-width:520px;margin:22px 0 30px}
-.hbtns{display:flex;gap:12px;flex-wrap:wrap}
-.himg{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--acc2)}
-.himg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
-.loaded .himg img{transform:scale(1)}
-.badge{position:absolute;left:18px;bottom:18px;right:18px;background:var(--card);color:var(--fg);border-radius:18px;padding:14px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
-.badge b{font-size:28px;color:var(--acc);font-family:"Manrope"}.badge span{font-size:14px;color:var(--mut);line-height:1.35}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.fact{padding:20px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.fact b{display:block;font-size:30px;color:var(--acc)}.fact span{font-size:14px;color:var(--mut)}
-section{padding:70px 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px;flex-wrap:wrap}
-.sh h2{font-size:clamp(30px,3.6vw,46px);max-width:640px}.sh p{color:var(--mut);margin:0;max-width:380px}
-.usps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.usp{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
-.usp i{font-style:normal;font-size:30px;display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:var(--acc2);margin-bottom:18px}
-.usp h3{font-size:20px;margin-bottom:8px}.usp p{margin:0;color:var(--mut);font-size:15px}
-.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
-.cbox{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{border:1.5px solid var(--line);background:transparent;color:var(--fg);border-radius:14px;padding:12px 16px;font:600 15px/1.2 "Manrope";cursor:pointer;display:flex;gap:10px;align-items:center;transition:all .2s;text-align:left}
-.chip small{color:var(--mut);font-weight:400}
-.chip.on{border-color:var(--acc);background:var(--acc2);color:var(--fg)}
-.chip.on small{color:var(--acc);font-weight:700}
-.lbl{font-weight:700;margin:22px 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}.lbl:first-child{margin-top:0}
-.range{width:100%;accent-color:var(--acc)}
-.area{font-size:34px;font-family:"Manrope";font-weight:800}
-.sum{position:sticky;top:90px}
-.sum .tot{font-size:clamp(34px,4vw,48px);font-family:"Manrope";font-weight:800;color:var(--acc);margin:6px 0 4px}
-.sum ul{list-style:none;padding:0;margin:16px 0;font-size:15px;max-height:180px;overflow:auto}
-.sum li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
-.sum input,.sum select{width:100%;min-height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);padding:0 16px;font:inherit;margin-bottom:10px}
-.sum .btn{width:100%}
-.note{font-size:13px;color:var(--mut);margin-top:10px}
-.gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;height:440px}
-.gal div{border-radius:24px;overflow:hidden;background:var(--acc2)}.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal div:hover img{transform:scale(1.05)}
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rev{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
-.stars{color:#F5B300;letter-spacing:3px}.rev blockquote{margin:12px 0 16px;font-size:17px}.rev figcaption{font-weight:700}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.vcard{background:var(--acc);color:var(--on);border-radius:28px;padding:40px}
-.vcard h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:18px}.vcard p{margin:6px 0;font-size:18px;opacity:.92}
-.vcard .btn{background:var(--on);color:var(--acc);margin-top:22px}
-.map{border-radius:28px;overflow:hidden;min-height:340px;border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:340px;border:0}
-footer{padding:34px 0 110px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
-.fab svg{width:32px;height:32px;fill:#fff}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}button{font:inherit}
+.demo{position:relative;z-index:70;background:#111;color:#eee;font:500 12.5px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px}.demo a{color:#fff;font-weight:700}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7)}
+.fab svg{width:30px;height:30px;fill:#fff}
+html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}html.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){.fab{bottom:86px}}
+
+:root{--bg:#EAF1F6;--ink:#0E2433;--b:#1F6FEB;--coral:#FF7A59;--lil:#D9C7FF;--mint:#BDEFD9}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "Inter Tight",sans-serif}
+.is{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:-.01em;line-height:.95;margin:0}.is i{color:var(--b)}
+.wrap{width:min(1240px,100% - 28px);margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:99px;padding:10px 10px 10px 26px;margin-top:14px;position:sticky;top:10px;z-index:50;box-shadow:0 10px 30px -20px rgba(14,36,51,.4)}
+.logo{font:600 20px "Inter Tight";text-decoration:none}.logo i{font:italic 26px "Instrument Serif";color:var(--b)}
+.nl{display:flex;gap:26px;font-weight:500;font-size:15px}.nl a{text-decoration:none;opacity:.75}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 24px;border-radius:99px;background:var(--b);color:#fff;font-weight:600;text-decoration:none;border:0;cursor:pointer}
+.bt.w{background:#fff;color:var(--ink)}.bt.d{background:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.hl{background:#fff;border-radius:36px;padding:50px;display:flex;flex-direction:column;justify-content:space-between;min-height:600px}
+.lang{display:inline-flex;gap:6px;background:var(--bg);padding:5px;border-radius:99px;font-size:13px;font-weight:600;align-self:flex-start}.lang span{padding:6px 12px;border-radius:99px}.lang span:first-child{background:var(--ink);color:#fff}
+.hl h1{font-size:clamp(56px,7vw,112px);margin:30px 0 20px}
+.hl p{font-size:18px;max-width:460px;opacity:.75;margin:0 0 28px}
+.hr{border-radius:36px;overflow:hidden;position:relative;min-height:600px}.hr img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.glass{position:absolute;left:20px;right:20px;bottom:20px;background:rgba(255,255,255,.75);backdrop-filter:blur(14px);border-radius:24px;padding:18px 20px;display:flex;align-items:center;gap:16px}
+.glass b{font:italic 44px "Instrument Serif"}.glass .av{display:flex}.glass .av span{width:34px;height:34px;border-radius:50%;border:2px solid #fff;margin-left:-8px;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff}
+.bnt{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.bnt div{border-radius:30px;padding:28px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
+.bnt b{font:italic 60px/1 "Instrument Serif"}
+.c1{background:var(--coral);color:#fff}.c2{background:var(--lil)}.c3{background:var(--mint)}.c4{background:var(--ink);color:#fff}
+section{padding:100px 0}
+.h2{font-size:clamp(46px,6vw,88px)}
+.srv{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.srv div{background:#fff;border-radius:30px;padding:32px;transition:.3s}.srv div:hover{background:var(--b);color:#fff;transform:translateY(-4px)}
+.srv em{font-style:normal;display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--bg);font-size:26px;margin-bottom:40px}.srv h3{font:italic 34px "Instrument Serif";margin:0 0 8px}.srv p{margin:0;opacity:.7}
+.cl{background:#fff;border-radius:40px;padding:50px clamp(20px,4vw,50px);display:grid;grid-template-columns:1fr 1fr;gap:40px}
+#cOpts{display:flex;flex-direction:column;gap:8px;margin-top:26px}
+.chip{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-radius:18px;background:var(--bg);border:2px solid transparent;cursor:pointer;font-weight:600;font-size:16px;text-align:left;transition:.2s}
+.chip small{font-weight:600;color:var(--b)}.chip.on{border-color:var(--b);background:#fff;box-shadow:0 10px 24px -14px var(--b)}
+.res{background:var(--ink);color:#fff;border-radius:30px;padding:32px;align-self:start}
+#cTot{font:italic 72px/1 "Instrument Serif";margin:6px 0 16px}#cList{list-style:none;padding:0;margin:0 0 18px;font-size:14px;opacity:.85}#cList li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+#cTimes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.slot{border:0;border-radius:12px;padding:10px 14px;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;font-weight:600}.slot.on{background:var(--b)}
+.res input,.res select{width:100%;height:52px;border-radius:14px;border:0;padding:0 14px;font:inherit;margin-bottom:10px}
+.res .bt{width:100%}
+.rvs{columns:3;column-gap:14px;margin-top:40px}
+.rvs figure{break-inside:avoid;margin:0 0 14px;background:#fff;border-radius:28px;padding:28px}.rvs blockquote{margin:0 0 16px;font-size:17px}.rvs figcaption{font-weight:700}.rvs .kz{background:var(--lil)}
+.st{color:#F5A623;letter-spacing:3px;margin-bottom:10px}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hw{background:#fff;border-radius:36px;padding:46px}.hw p{margin:8px 0;font-size:17px}
+.bus{display:flex;gap:8px;margin:16px 0}.bus span{background:var(--b);color:#fff;border-radius:10px;padding:6px 12px;font-weight:700}
+.mp{border-radius:36px;overflow:hidden;min-height:420px}.mp iframe{width:100%;height:100%;min-height:420px;border:0}
+footer{padding:40px 0 120px;text-align:center;opacity:.6;font-size:14px}
 .mbar{display:none}
-html.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
-html.js .rv.in{opacity:1;transform:none}
 @media(max-width:900px){
- .links{display:none}.hgrid,.calc,.visit{grid-template-columns:minmax(0,1fr)}.hgrid>*,.calc>*,.visit>*{min-width:0}.hero h1{font-size:clamp(34px,9.5vw,48px);overflow-wrap:break-word}.sh h2{overflow-wrap:break-word}.hero{padding:28px 0 20px}.hgrid{gap:26px}
- .himg{aspect-ratio:4/3.4;order:-1}.facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:26px}.fact{padding:14px}.fact b{font-size:20px}.fact span{font-size:12px;display:block;line-height:1.3}
- .usps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.usp{padding:18px}.usp h3{font-size:17px}.usp p{font-size:13.5px}
- .revs{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;height:auto}.gal div{aspect-ratio:1}.gal div:first-child{grid-column:1/3;aspect-ratio:16/10}
- section{padding:50px 0}.hero p{font-size:17px}.nav .btn{display:none}.sum{position:static}.cbox{padding:20px}
- .fab{bottom:84px}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);gap:10px}
- .mbar .btn{flex:1;min-width:0;font-size:15px;padding:0 14px;min-height:50px}.mbar .ghost{flex:0 0 auto;padding:0 18px}
+ .nl{display:none}nav .bt{height:44px;padding:0 16px;font-size:14px}
+ .hero,.cl,.how{grid-template-columns:1fr}.hl{padding:30px;min-height:auto}.hr{min-height:360px;order:-1}
+ .bnt{grid-template-columns:1fr 1fr}.bnt div{min-height:160px;padding:22px}.bnt b{font-size:44px}
+ section{padding:64px 0}.srv{grid-template-columns:1fr}.rvs{columns:1}.cl{border-radius:30px;padding:28px 16px}.hw{padding:30px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff}.mbar .bt{flex:1}
 }
-</style>
-</head>
-<body>
-<div class="demo">Демо-макет сайта от веб-студии ESPADA для «Жансен». Цены условные, отзывы настоящие (Google Карты) — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
-<header><div class="wrap nav">
- <a class="logo" href="#">Жансен<small>Стоматология · Актобе</small></a>
- <nav class="links"><a href="#why">Почему мы</a><a href="#calc">Цены</a><a href="#gal">Фото</a><a href="#rev">Отзывы</a><a href="#visit">Адрес</a></nav>
- <a class="btn" href="#calc">Записаться к врачу</a>
-</div></header>
+</style></head><body>
+<div class="demo">Сайт-пример от веб-студии ESPADA. Цены условные, отзывы настоящие (Google Карты) — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
+<div class="wrap"><nav><a class="logo" href="#"><i>Жансен</i> стоматология</a><div class="nl"><a href="#srv">Лечение</a><a href="#calc">Цены</a><a href="#rev">Отзывы</a><a href="#how">Как добраться</a></div><a class="bt" href="#calc">Записаться</a></nav>
+<header class="hero">
+ <div class="hl"><div><div class="lang"><span>Қазақша</span><span>Русский</span></div>
+  <h1 class="is">Тіс емдеу <i>ауыртпай.</i><br>Лечим без боли.</h1>
+  <p>Исправляем то, что не получилось в другой клинике. Объясняем каждый шаг и называем цену до начала лечения.</p></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="bt" href="#calc">Записаться к врачу</a><a class="bt w" style="background:var(--bg)" href="tel:+77767971818">+7 776 797 18 18</a></div></div>
+ <div class="hr"><img src="img/hero.jpg" alt="Стоматология «Жансен»" fetchpriority="high">
+  <div class="glass"><b>5.0</b><div><div class="st" style="margin:0">★★★★★</div>Все отзывы на Google Картах — пять звёзд</div><div class="av" style="margin-left:auto"><span style="background:var(--coral)">М</span><span style="background:var(--b)">Б</span><span style="background:#7C5CFF">Д</span></div></div></div>
+</header>
+<div class="bnt">
+ <div class="c1 rv"><span>оценка пациентов</span><b>5.0</b></div>
+ <div class="c2 rv"><span>врачи Алмат, Сержан, Ержан</span><b>3+</b></div>
+ <div class="c3 rv"><span>Пн–Сб</span><b>9–19</b></div>
+ <div class="c4 rv"><span>консультация</span><b>0 ₸</b></div>
+</div>
 
-<main>
-<section class="hero"><div class="wrap">
- <div class="hgrid">
-  <div>
-   <span class="tag">📍 Ул. Бр. Жубановых, 272 · Актобе</span>
-   <h1>Тіс емдеу <em>ауыртпай</em>. Лечим без боли.</h1>
-   <p>Переделываем то, что не получилось в другой клинике. Объясняем каждый шаг и называем цену заранее.</p>
-   <div class="hbtns"><a class="btn" href="#calc">Записаться к врачу →</a><a class="btn ghost" href="#calc">Посмотреть цены</a></div>
-  </div>
-  <div class="himg"><img src="img/hero.jpg" alt="Жансен" fetchpriority="high">
-   <div class="badge"><b>5.0</b><span>★★★★★<br>по отзывам на Google Картах</span></div></div>
- </div>
- <div class="facts"><div class="fact"><b>5.0 ★</b><span>оценка пациентов</span></div><div class="fact"><b>Пн–Сб</b><span>9:00–19:00</span></div><div class="fact"><b>🚌</b><span>маршруты 11, 20, 24, 48</span></div></div>
+<section id="srv"><h2 class="is h2 rv">Чем <i>поможем</i></h2>
+ <div class="srv">
+  <div class="rv"><em>🦷</em><h3>Лечение без боли</h3><p>Кариес, пульпит, лечение каналов под современной анестезией.</p></div>
+  <div class="rv"><em>🔁</em><h3>Перелечивание</h3><p>Исправим пломбу или лечение, которые не получились в другой клинике.</p></div>
+  <div class="rv"><em>👑</em><h3>Коронки и удаление</h3><p>Протезирование, удаление, профгигиена.</p></div>
+ </div></section>
+
+<section id="calc" style="padding-top:0"><div class="cl rv">
+ <div><h2 class="is h2">Сколько <i>стоит</i>?</h2><p style="opacity:.7;margin:14px 0 0">Отметьте, что нужно. Врач подтвердит цену после осмотра — заранее, до начала лечения.</p><div id="cOpts"></div></div>
+ <div class="res"><span style="opacity:.7">Примерно</span><div id="cTot">0 ₸</div><ul id="cList"></ul><input id="cName" placeholder="Ваше имя"><select id="cDay"></select><div id="cTimes"></div><button class="bt" id="cSend" type="button">Записаться через WhatsApp</button></div>
 </div></section>
 
-<section id="why"><div class="wrap">
- <div class="sh"><h2>Почему выбирают «Жансен»</h2><p>Коротко о том, за что нас рекомендуют друзьям.</p></div>
- <div class="usps"><div class="usp rv"><i>🦷</i><h3>Без боли</h3><p>Пациенты пишут: «ауыртпай», «безболезненно».</p></div><div class="usp rv"><i>🔁</i><h3>Перелечим</h3><p>Исправим пломбу или лечение из другой клиники.</p></div><div class="usp rv"><i>🗣</i><h3>Қазақша / по-русски</h3><p>Объясняем понятно на удобном языке.</p></div><div class="usp rv"><i>📍</i><h3>Легко найти</h3><p>Угол Бр. Жубановых и Макаренко, рядом БСМП.</p></div></div>
+<section id="rev" style="padding-top:0"><h2 class="is h2 rv">Пациенты <i>пишут</i></h2>
+ <div class="rvs">
+  <figure class="kz rv"><div class="st">★★★★★</div><blockquote>«Жансен стоматологиясын шын жүректен ұсынамын! Басқа стоматологияда дұрыс емделмеген тісімді осында кәсіби түрде қайта емдеп берді. Ауыртпай, түсіндіріп, өте ұқыпты жасады.»</blockquote><figcaption>Мира Рамазанкызы</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Хочу выразить огромную благодарность врачу Алмату Ордабаевичу — знаток своего дела, безболезненно и качественно.»</blockquote><figcaption>Бауыржан Абил</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Ребята-стоматологи очень вежливые, оказали нужную услугу на отличном уровне! Спасибо Сержану, Ержану и Еркошу!»</blockquote><figcaption>Данагул Козданова</figcaption></figure>
+ </div></section>
+
+<section id="how" style="padding-top:0"><div class="how">
+ <div class="hw rv"><h2 class="is h2">Как <i>добраться</i></h2><p>📍 ул. Братьев Жубановых, 272 — у угла с ул. Макаренко, рядом БСМП</p><div class="bus"><span>11</span><span>20</span><span>24</span><span>48</span></div><p>🕘 Пн–Сб 9:00–19:00, Вс — выходной</p><p>📞 <a href="tel:+77767971818">+7 776 797 18 18</a></p><br><a class="bt d" href="https://wa.me/77767971818" target="_blank">Написать в WhatsApp</a></div>
+ <div class="mp rv"><iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2963182,57.1463502&z=16&output=embed"></iframe></div>
 </div></section>
-
-<section id="calc"><div class="wrap">
- <div class="sh"><h2>Посчитайте лечение</h2><p>Отметьте, что нужно — врач подтвердит цену после осмотра</p></div>
- <div class="calc">
-  <div class="cbox rv" id="cOpts"></div>
-  <div class="cbox sum rv">
-   <div class="lbl">Итого примерно</div>
-   <div class="tot" id="cTot">0 ₸</div>
-   <ul id="cList"></ul>
-   <input id="cName" placeholder="Ваше имя" autocomplete="name">
-   <select id="cDay"></select>
-   <button class="btn" id="cSend" type="button">Отправить в WhatsApp</button>
-   <div class="note">Откроется WhatsApp с готовым сообщением — вам ответят в течение 10 минут.</div>
-  </div>
- </div>
-</div></section>
-
-<section id="gal"><div class="wrap">
- <div class="sh"><h2>Как это выглядит у нас</h2><p>ул. Братьев Жубановых, 272 — заходите посмотреть вживую.</p></div>
- <div class="gal rv"><div><img src="img/g1.jpg" alt="" loading="lazy"></div><div><img src="img/g2.jpg" alt="" loading="lazy"></div><div><img src="img/g3.jpg" alt="" loading="lazy"></div></div>
-</div></section>
-
-<section id="rev"><div class="wrap">
- <div class="sh"><h2>Что говорят клиенты</h2><p>Настоящие отзывы с Google Карт.</p></div>
- <div class="revs"><figure class="rev rv"><div class="stars">★★★★★</div><blockquote>«Жансен стоматологиясын шын жүректен ұсынамын! Басқа стоматологияда дұрыс емделмеген тісімді осында кәсіби түрде қайта емдеп берді. Ауыртпай, түсіндіріп, өте ұқыпты жасады.»</blockquote><figcaption>Мира Рамазанкызы</figcaption></figure><figure class="rev rv"><div class="stars">★★★★★</div><blockquote>«Хочу выразить огромную благодарность врачу Алмату Ордабаевичу — знаток своего дела, безболезненно и качественно.»</blockquote><figcaption>Бауыржан Абил</figcaption></figure><figure class="rev rv"><div class="stars">★★★★★</div><blockquote>«Ребята-стоматологи очень вежливые, я рада таким докторам, что оказывали нужную услугу на отличном уровне! Спасибо Сержану, Ержану и Еркошу!»</blockquote><figcaption>Данагул Козданова</figcaption></figure></div>
-</div></section>
-
-<section id="visit"><div class="wrap visit">
- <div class="vcard rv"><h2>Ждём вас</h2><p>📍 Актобе, ул. Братьев Жубановых, 272</p><p>🕘 Пн–Сб 9:00–19:00</p><p>📞 <a href="tel:+77767971818">+7 776 797 18 18</a></p>
-  <a class="btn" href="https://wa.me/77767971818?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!" target="_blank">Написать в WhatsApp</a></div>
- <div class="map rv"><iframe loading="lazy" src="https://maps.google.com/maps?q=%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5%2C%20%D1%83%D0%BB.%20%D0%91%D1%80%D0%B0%D1%82%D1%8C%D0%B5%D0%B2%20%D0%96%D1%83%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B%D1%85%2C%20272&z=15&output=embed" title="Карта"></iframe></div>
-</div></section>
-</main>
-
-<footer><div class="wrap">© 2026 Жансен · Стоматология в Актобе · Сайт сделан в веб-студии <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div></footer>
-
+<footer>© 2026 Стоматология «Жансен», Актобе</footer></div>
+<div class="mbar"><a class="bt" href="#calc">Записаться к врачу</a></div>
 <a class="fab" href="https://wa.me/77767971818" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
-<div class="mbar"><a class="btn ghost" href="#visit">📍</a><a class="btn" href="#calc">Записаться к врачу</a></div>
-
+<script type="application/json" id="cData">{"name":"Жансен","wa":"77767971818","ask":"Интересует","fallback":"Хочу записаться на консультацию.","times":["9:00","11:00","13:00","15:00","17:00"],"items":[["Консультация",0],["Профгигиена",15000],["Пломба",13000],["Лечение каналов",30000],["Удаление зуба",8000],["Коронка",60000]]}</script>
 <script>
 document.documentElement.classList.add('js');
-addEventListener('load',function(){document.body.classList.add('loaded')});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})},2500);
 </script>
-<script>
-(function(){
-var D={"items": [["Консультация", 0], ["Профгигиена", 15000], ["Пломба", 13000], ["Лечение каналов", 30000], ["Удаление зуба", 8000], ["Коронка", 60000]], "extras": [], "area": false, "wa": "77767971818", "name": "Жансен"};
-var box=document.getElementById('cOpts'),tot=document.getElementById('cTot'),list=document.getElementById('cList');
-var fmt=function(n){return n.toLocaleString('ru-RU').replace(/,/g,' ')+' ₸'};
-var sel=D.area?[0]:[],ex=[],m2=50,h='';
-if(D.area){
- h+='<div class="lbl">Площадь квартиры</div><div class="area"><span id="cM">50</span> м²</div><input class="range" id="cR" type="range" min="20" max="200" value="50">';
- h+='<div class="lbl">Тип ремонта</div><div class="chips" data-g="main">';
- D.items.forEach(function(it,i){h+='<button type="button" class="chip'+(i===0?' on':'')+'" data-i="'+i+'">'+it[0]+' <small>'+fmt(it[1])+'/м²</small></button>'});
- h+='</div><div class="lbl">Дополнительно</div><div class="chips" data-g="ex">';
- D.extras.forEach(function(it,i){h+='<button type="button" class="chip" data-i="'+i+'">'+it[0]+' <small>+'+fmt(it[1])+'/м²</small></button>'});
- h+='</div>';
-}else{
- h+='<div class="lbl">Услуги</div><div class="chips" data-g="multi">';
- D.items.forEach(function(it,i){h+='<button type="button" class="chip" data-i="'+i+'">'+it[0]+' <small>'+(it[1]?fmt(it[1]):'бесплатно')+'</small></button>'});
- h+='</div>';
-}
-box.innerHTML=h;
-box.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){
- var b=e.target.closest('.chip');if(!b)return;var i=+b.dataset.i,t=g.dataset.g;
- if(t==='main'){sel=[i];g.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c===b)})}
- else{var arr=t==='ex'?ex:sel,k=arr.indexOf(i);if(k<0)arr.push(i);else arr.splice(k,1);b.classList.toggle('on')}
- calc()})});
-var r=document.getElementById('cR');if(r)r.oninput=function(){m2=+r.value;document.getElementById('cM').textContent=m2;calc()};
-var lines=[];
-function calc(){
- lines=[];var s=0;
- if(D.area){sel.forEach(function(i){var v=D.items[i][1]*m2;s+=v;lines.push([D.items[i][0]+' ремонт, '+m2+' м²',v])});
-  ex.forEach(function(i){var v=D.extras[i][1]*m2;s+=v;lines.push([D.extras[i][0],v])})}
- else sel.forEach(function(i){s+=D.items[i][1];lines.push([D.items[i][0],D.items[i][1]])});
- tot.textContent=(D.area?'≈ ':'')+fmt(s);
- list.innerHTML=lines.length?lines.map(function(l){return '<li><span>'+l[0]+'</span><b>'+(l[1]?fmt(l[1]):'0 ₸')+'</b></li>'}).join(''):'<li><span>Пока ничего не выбрано</span></li>';
-}
-var dsel=document.getElementById('cDay'),days=['Сегодня','Завтра'],wd=['вс','пн','вт','ср','чт','пт','сб'];
+<script>(function(){
+var D=JSON.parse(document.getElementById('cData').textContent);
+var box=document.getElementById('cOpts');if(!box)return;
+var tot=document.getElementById('cTot'),list=document.getElementById('cList'),tw=document.getElementById('cTimes');
+var fmt=function(n){return n.toLocaleString('ru-RU').replace(/ |,/g,' ')+' ₸'};
+var sel=[],lines=[],time='';
+box.innerHTML=D.items.map(function(it,i){return '<button type="button" class="chip" data-i="'+i+'"><span>'+it[0]+'</span><small>'+(it[1]?fmt(it[1]):'бесплатно')+'</small></button>'}).join('');
+box.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var i=+b.dataset.i,k=sel.indexOf(i);if(k<0)sel.push(i);else sel.splice(k,1);b.classList.toggle('on');calc()});
+if(tw&&D.times){tw.innerHTML=D.times.map(function(t){return '<button type="button" class="slot">'+t+'</button>'}).join('');
+ tw.addEventListener('click',function(e){var b=e.target.closest('.slot');if(!b)return;time=b.textContent;tw.querySelectorAll('.slot').forEach(function(x){x.classList.toggle('on',x===b)})})}
+function calc(){lines=sel.map(function(i){return D.items[i]});var s=lines.reduce(function(a,l){return a+l[1]},0);
+ tot.textContent=fmt(s);if(list)list.innerHTML=lines.length?lines.map(function(l){return '<li><span>'+l[0]+'</span><b>'+(l[1]?fmt(l[1]):'0 ₸')+'</b></li>'}).join(''):'<li><span>'+(D.empty||'Пока ничего не выбрано')+'</span></li>'}
+var ds=document.getElementById('cDay'),days=['Сегодня','Завтра'],wd=['вс','пн','вт','ср','чт','пт','сб'];
 for(var k=2;k<7;k++){var d=new Date();d.setDate(d.getDate()+k);days.push(wd[d.getDay()]+', '+d.getDate()+'.'+String(d.getMonth()+1).padStart(2,'0'))}
-dsel.innerHTML=days.map(function(x){return '<option>'+x+'</option>'}).join('');
-document.getElementById('cSend').onclick=function(){
- var n=document.getElementById('cName').value.trim();
- var t='Здравствуйте! Пишу с сайта «'+D.name+'».'+(n?'\nМеня зовут '+n+'.':'')+'\n'+(lines.length?'Интересует:\n'+lines.map(function(l){return '— '+l[0]}).join('\n')+'\nИтого по сайту: '+tot.textContent:'Хочу записаться.')+'\nКогда удобно: '+dsel.value;
- window.open('https://wa.me/'+D.wa+'?text='+encodeURIComponent(t),'_blank');
-};
-calc();
-})();
-</script>
+ds.innerHTML=days.map(function(x){return '<option>'+x+'</option>'}).join('');
+document.getElementById('cSend').onclick=function(){var n=document.getElementById('cName').value.trim();
+ var t='Здравствуйте! Пишу с сайта «'+D.name+'».'+(n?'\nМеня зовут '+n+'.':'')+'\n'+(lines.length?D.ask+':\n'+lines.map(function(l){return '— '+l[0]}).join('\n')+'\nПо сайту: '+tot.textContent:D.fallback)+'\nКогда: '+ds.value+(time?', '+time:'');
+ window.open('https://wa.me/'+D.wa+'?text='+encodeURIComponent(t),'_blank')};
+calc();})();</script>
 <!--phone-qr-->
 <style>
 .pq{position:fixed;right:20px;bottom:92px;z-index:9999;width:220px;background:#fff;color:#111;border-radius:18px;padding:16px 16px 14px;box-shadow:0 18px 50px rgba(0,0,0,.28);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
@@ -269,5 +193,4 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&pm.classList.contain
 var d=document.querySelector('.demo');if(d){var a=document.createElement('a');a.className='pq-open';a.href='#';a.textContent='📱 Смотреть с телефона';a.onclick=function(e){e.preventDefault();pmOpen()};d.appendChild(a)}
 })();</script>
 <!--/phone-qr-->
-</body>
-</html>
+</body></html>
