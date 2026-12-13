@@ -76,7 +76,7 @@ for f in sorted(os.listdir(SRC)):
     h = open(os.path.join(SRC, f), encoding="utf-8").read()
     wa = re.search(r'"wa":"(\d+)"', h).group(1)
     url = f"https://scroll94.github.io/aktobe/{slug}/"
-    h = (h.replace("{{COMMON_CSS}}", COMMON_CSS).replace("{{FAB}}", FAB.replace("{WA}", wa))
+    h = (h.replace("{{ZV}}", open(os.path.join(SRC, "zv.css"), encoding="utf-8").read()).replace("{{COMMON_CSS}}", COMMON_CSS).replace("{{FAB}}", FAB.replace("{WA}", wa))
           .replace("{{CALC_JS}}", CALC_JS).replace("{{QR}}", qr_block(url))
           .replace("{{DEMO}}", '<div class="demo">Сайт-пример от веб-студии ESPADA. Цены условные, отзывы настоящие (Google Карты) — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>'))
     IC={"📍 ":'<svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',

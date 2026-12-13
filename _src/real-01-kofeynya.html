@@ -2,109 +2,55 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Кофейня · Абилкайыр хана, 78 · Актобе</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Manrope:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{{COMMON_CSS}}
-:root{--bg:#1B120D;--bg2:#24180F;--cr:#EADBC4;--mut:#B9A68D;--cop:#D49A62;--sel:#D49A62;--self:#1B120D}
-body{background:var(--bg);color:var(--cr);font:400 16px/1.6 Manrope,sans-serif}
-.u{font-family:Unbounded,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;margin:0}
-.s{font:italic 500 1.08em "Cormorant Garamond",serif;color:var(--cop);text-transform:none;letter-spacing:0}
-.m{font:400 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.wrap{width:min(1320px,100% - 40px);margin:0 auto}
-header{position:fixed;top:36px;left:0;right:0;z-index:40;mix-blend-mode:normal}
-.nav{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font:700 18px Unbounded;letter-spacing:.06em;text-decoration:none}
-.nl{display:flex;align-items:center;gap:28px}.nl a{text-decoration:none}.nl a.m{color:var(--cr)}
-.pill{display:inline-flex;align-items:center;height:44px;padding:0 22px;border:1px solid rgba(234,219,196,.45);border-radius:99px;text-decoration:none;font:600 13px Manrope;letter-spacing:.08em;text-transform:uppercase;color:var(--cr);background:none;cursor:pointer;transition:background .3s,color .3s}
-.pill:hover{background:var(--cr);color:var(--bg)}
-.hero{min-height:calc(100svh - 36px);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(60% 50% at 50% 45%,#3A2617 0%,var(--bg) 70%)}
-.meta{position:absolute;top:112px;left:0;right:0}.meta .wrap{display:flex;justify-content:space-between}
-.word{font-size:clamp(52px,12.4vw,210px);text-align:center;position:relative;z-index:1;white-space:nowrap}
-.word span{display:inline-block;transform:translateY(110%);opacity:0;animation:up 1.1s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes up{to{transform:none;opacity:1}}
-.cup{position:absolute;z-index:2;left:50%;top:50%;width:min(300px,42vw);aspect-ratio:3/4;transform:translate(-50%,-62%);border-radius:18px;overflow:hidden;box-shadow:0 60px 80px -40px rgba(0,0,0,.85)}
-.cup img{width:100%;height:118%;object-fit:cover;will-change:transform}
-.foot{position:absolute;bottom:34px;left:0;right:0}.foot .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px}
-.foot p{margin:0;font:700 clamp(15px,1.5vw,20px)/1.25 Unbounded;text-transform:uppercase}
-.foot .r{text-align:right}
-.man{padding:150px 0 110px;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:end}
-.man h2{font-size:clamp(34px,4.4vw,68px)}
-.man p{font:italic 500 22px/1.45 "Cormorant Garamond",serif;color:var(--cr);margin:0 0 18px}
-.band{border-block:1px solid rgba(234,219,196,.14);overflow:hidden;white-space:nowrap;padding:26px 0}
-.band div{display:inline-block;animation:mq 34s linear infinite;font:700 clamp(44px,6vw,92px)/1 Unbounded;text-transform:uppercase}
-.band i{font:italic 500 1.05em "Cormorant Garamond";color:var(--cop);text-transform:none}.band b{display:inline-block;margin:0 .45em;color:var(--cop);font-weight:400;font-size:.5em;vertical-align:middle}
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:120px 0}
-.menu{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
-.mh{position:sticky;top:120px;align-self:start}
-.mh h2{font-size:clamp(40px,5vw,80px);margin-bottom:22px}.mh p{color:var(--mut);max-width:380px}
-.ph2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}.ph2 img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
-#cOpts{display:flex;flex-direction:column}
-.chip{display:flex;align-items:baseline;gap:18px;padding:22px 4px;border:0;border-bottom:1px solid rgba(234,219,196,.14);background:none;color:var(--cr);cursor:pointer;text-align:left;font:700 clamp(20px,2.2vw,30px)/1.1 Unbounded;text-transform:uppercase;transition:color .25s,padding .35s cubic-bezier(.16,1,.3,1)}
-.chip span{flex:1}.chip small{font:400 14px "IBM Plex Mono";color:var(--mut);letter-spacing:.06em}
-.chip::before{content:"+";font:400 22px "IBM Plex Mono";color:var(--mut);width:22px;transition:transform .3s}
-.chip:hover{padding-left:14px;color:#fff}.chip.on{color:var(--cop)}.chip.on::before{content:"●";color:var(--cop)}.chip.on small{color:var(--cop)}
-.order{margin-top:34px;background:var(--bg2);border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center}
-.order .t{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
-#cTot{font:700 34px Unbounded;color:var(--cop)}
-.order input,.order select{height:52px;border-radius:12px;border:1px solid rgba(234,219,196,.18);background:var(--bg);color:var(--cr);padding:0 14px;font:inherit;width:100%}
-.order .pill{height:52px;background:var(--cop);border-color:var(--cop);color:var(--bg)}
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;margin-top:60px}
-.revs blockquote{margin:0 0 18px;font:italic 500 26px/1.35 "Cormorant Garamond",serif}
-.big{font-size:clamp(70px,13vw,210px);color:var(--cop)}
-.find{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fc h2{font-size:clamp(40px,5vw,78px);margin-bottom:30px}.fc p{font-size:18px;margin:8px 0}
-.map{border-radius:20px;overflow:hidden;min-height:420px}.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(1) invert(.92) sepia(.4) hue-rotate(-10deg) contrast(.9)}
-footer{padding:50px 0 120px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.mbar{display:none}
-@media(max-width:900px){
- .nl a:not(.pill){display:none}header{top:32px}.meta{top:100px}.meta .wrap span:nth-child(2){display:none}
- .cup{width:52vw;transform:translate(-50%,-58%)}.foot .wrap{flex-direction:column;align-items:flex-start}.foot .r{text-align:left}
- .man,.menu,.find{grid-template-columns:1fr}.man{padding:90px 0 60px;gap:24px}.mh{position:static}section{padding:80px 0}
- .order{grid-template-columns:1fr}.revs{grid-template-columns:1fr;gap:30px}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg)}.mbar .pill{flex:1;justify-content:center;background:var(--cop);color:var(--bg);border-color:var(--cop)}
-}
+:root{--bg:#0F0B08;--card:#1A1410;--tx:#F1E9DD;--hd:#EFE3D0;--mut:#9C8E7E;--mut2:#BCAE9C;--acc:#E0A15C;--onacc:#1A1008;--g1:rgba(176,98,38,.55);--g2:rgba(120,64,28,.45);--sel:#E0A15C;--self:#1A1008}
+{{ZV}}
 </style></head><body>
 {{DEMO}}
-<header><div class="wrap nav"><a class="logo" href="#">КОФЕЙНЯ</a><div class="nl"><span class="m" id="clk">Актобе</span><a class="m" href="#menu">Меню</a><a class="m" href="#find">Адрес</a><a class="pill" href="#menu">Заказать</a></div></div></header>
+<header><div class="wrap nav"><a class="logo" href="#"><i></i>Кофейня</a><nav class="nl"><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#rev">Отзывы</a><a href="#find">Адрес</a></nav><a class="pill r" href="#menu">Заказать</a></div></header>
+
 <section class="hero" style="padding:0">
- <div class="meta"><div class="wrap m"><span>[ кофе-бар ]</span><span>Абилкайыр хана, 78</span><span>50°17′ N · 57°10′ E</span></div></div>
- <h1 class="u word" aria-label="Кофейня"><span>К</span><span>О</span><span>Ф</span><span>Е</span><span>Й</span><span>Н</span><span>Я</span></h1>
- <div class="cup"><img src="img/p1.jpg" alt="Кофе со льдом" id="cupImg" fetchpriority="high"></div>
- <div class="foot"><div class="wrap"><p>Каждый день<br><span class="s">с 9:00 до полуночи</span></p><a class="pill" href="#menu">Заказать навынос</a><p class="r">4.6 на Google Картах<br><span class="s">1057 отзывов</span></p></div></div>
+ <img src="img/p3.jpg" alt="Зал кофе-бара «Кофейня»" fetchpriority="high">
+ <div class="giant"><small>Кофе-бар на Абилкайыр хана, 78</small><h1>Кофейня</h1></div>
+ <div class="hb"><div class="wrap"><p>Кофе, десерты и завтраки. Каждый день с 9:00 до полуночи.</p>
+  <a class="pill" href="#menu">Смотреть меню <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  <div class="r"><b>4.6 на Google Картах</b>1057 отзывов</div></div></div>
 </section>
 
-<div class="wrap man">
- <h2 class="u rv">Кофе, десерты, <span class="s">завтраки.</span> Вечером свободных столов мало.</h2>
- <div class="rv"><p>Отправьте заказ в WhatsApp — заберёте готовый, без очереди у стойки.</p><span class="m">— Кофейня, Абилкайыр хана, 78</span></div>
-</div>
-<div class="band" aria-hidden="true"><div>Эспрессо <b>◆</b> <i>капучино</i> <b>◆</b> Раф <b>◆</b> <i>чизкейк</i> <b>◆</b> Латте <b>◆</b> <i>круассан</i> <b>◆</b> Эспрессо <b>◆</b> <i>капучино</i> <b>◆</b> Раф <b>◆</b> <i>чизкейк</i> <b>◆</b> Латте <b>◆</b> <i>круассан</i> <b>◆</b></div></div>
-
-<section id="menu"><div class="wrap menu">
- <div class="mh"><h2 class="u">Меню</h2><p>Отметьте, что хотите. Сумма посчитается сама, заказ уйдёт бариста в WhatsApp.</p><div class="ph2"><img src="img/g2.jpg" alt="" loading="lazy"><img src="img/p2.jpg" alt="" loading="lazy"></div></div>
- <div><div id="cOpts"></div>
-  <div class="order"><div class="t"><span class="m">Ваш заказ</span><span id="cTot">0 ₸</span></div><input id="cName" placeholder="Имя"><select id="cDay"></select><button class="pill" id="cSend" type="button">Отправить</button></div></div>
+<section id="about" class="glow"><div class="wrap">
+ <div class="intro"><div><div class="lab"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg>Кофейня, Актобе</div><h2 class="on rv">Вечером мест мало.<br>Закажите заранее.</h2></div>
+  <div class="rv"><p>Отправьте заказ в WhatsApp, и бариста начнёт готовить. Вы заходите и забираете — без очереди у стойки.</p><a class="pill a" href="#menu">Собрать заказ <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+ <div class="bento">
+  <div class="cd ph c3 rv"><img src="img/g1.jpg" alt="" loading="lazy"><div class="t"><div class="k">Кофе</div><h3>Капучино, раф, латте.</h3><p>Классика и авторские напитки.</p></div></div>
+  <div class="cd ph c3 rv"><img src="img/p2.jpg" alt="" loading="lazy"><div class="t"><div class="k">Десерты</div><h3>Гости хвалят их больше всего.</h3><p>Чизкейки, торты, выпечка.</p></div></div>
+  <div class="cd c2 rv"><svg class="ast" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg><div class="num">1057</div><p style="margin-top:14px">отзывов на Google Картах</p></div>
+  <div class="cd c2 rv"><div class="k">Часы</div><h3>9:00 — 00:00</h3><p>Каждый день, без выходных.</p></div>
+  <div class="cd ph c2 rv"><img src="img/g3.jpg" alt="" loading="lazy"><div class="t"><div class="k">С утра</div><h3>Завтраки</h3></div></div>
+ </div>
 </div></section>
 
-<section id="rev" style="padding-top:0"><div class="wrap">
- <h2 class="u big">1057</h2><span class="m">отзывов на Google Картах</span>
+<section id="menu" style="padding-top:40px"><div class="wrap">
+ <div class="intro"><h2 class="on">Меню</h2><p>Отметьте позиции — сумма посчитается сама.</p></div>
+ <div class="ord"><div id="cOpts"></div>
+  <div class="sum"><div style="color:var(--mut);font-size:13px">Ваш заказ</div><div id="cTot">0 ₸</div><ul id="cList"></ul><input id="cName" placeholder="Имя"><select id="cDay"></select><button class="pill a" id="cSend" type="button">Отправить бариста</button></div></div>
+</div></section>
+
+<section id="rev" class="glow"><div class="wrap">
+ <div class="intro"><h2 class="on rv">Пишут гости.</h2><p class="rv">Из 1057 отзывов на Google Картах.</p></div>
  <div class="revs">
-  <figure class="rv" style="margin:0"><blockquote>«Лучшая кофейня в городе. Без вариантов.»</blockquote><span class="m">Азизбек Аманбаев</span></figure>
-  <figure class="rv" style="margin:0"><blockquote>«Очень уютное место, одно из моих любимых. Вкусная еда и отличные десерты. Прихожу часто.»</blockquote><span class="m">Mig Mca</span></figure>
-  <figure class="rv" style="margin:0"><blockquote>«Отличная еда, внимательный персонал. Зайдите, если вы в Актобе, — в любое время дня.»</blockquote><span class="m">Joseph Quinlan</span></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Лучшая кофейня в городе. Без вариантов.»</blockquote><figcaption>Азизбек Аманбаев</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Очень уютное место, одно из моих любимых. Вкусная еда и отличные десерты. Прихожу часто.»</blockquote><figcaption>Mig Mca</figcaption></figure>
+  <figure class="rv"><div class="st">★★★★★</div><blockquote>«Отличная еда, внимательный персонал. Зайдите, если вы в Актобе, — в любое время дня.»</blockquote><figcaption>Joseph Quinlan</figcaption></figure>
  </div></div></section>
 
-<section id="find" style="padding-top:0"><div class="wrap find">
- <div class="fc rv"><h2 class="u">Как нас <span class="s">найти</span></h2><p>📍 пр. Абилкайыр хана, 78</p><p>🕘 каждый день 9:00–00:00</p><p>📞 <a href="tel:+77132414430">+7 7132 41-44-30</a></p><br><a class="pill" href="#menu">Заказать навынос</a></div>
+<section id="find" style="padding-top:40px"><div class="wrap find">
+ <div class="cd rv"><div class="k">Адрес</div><h3 style="font-size:clamp(34px,3.6vw,54px)">Абилкайыр хана, 78</h3><p>📍 Актобе · 🕘 9:00–00:00</p><p style="margin:8px 0 24px">📞 <a href="tel:+77132414430">+7 7132 41-44-30</a></p><a class="pill a" href="#menu" style="align-self:flex-start">Заказать навынос</a></div>
  <div class="map rv"><iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2874534,57.1731445&z=16&output=embed"></iframe></div>
 </div></section>
-<footer><div class="wrap m"><span>© 2026 Кофейня</span><span>Актобе</span></div></footer>
-<div class="mbar"><a class="pill" href="#menu">Заказать навынос</a></div>
+<footer><div class="wrap"><span>© 2026 Кофе-бар «Кофейня»</span><span>Актобе</span></div></footer>
+<div class="mbar"><a class="pill a" href="#menu">Заказать навынос</a></div>
 {{FAB}}
-<script>
-document.querySelectorAll('.word span').forEach(function(s,i){s.style.animationDelay=(.08+i*.06)+'s'});
-var ci=document.getElementById('cupImg');addEventListener('scroll',function(){var y=Math.min(scrollY,900);ci.style.transform='translateY('+(-y*.12)+'px)'},{passive:true});
-(function t(){var c=document.getElementById('clk');var d=new Date(Date.now()+(new Date().getTimezoneOffset()+300)*60000);c.textContent='Актобе '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');setTimeout(t,20000)})();
-</script>
 <script type="application/json" id="cData">{"name":"Кофейня","wa":"77132414430","ask":"Хочу заказать","fallback":"Хочу сделать заказ.","items":[["Американо",900],["Капучино",1300],["Раф",1600],["Латте",1400],["Чай в чайнике",1500],["Чизкейк",1900],["Круассан",1100],["Завтрак",2900]]}</script>
 {{CALC_JS}}
 {{QR}}
