@@ -74,7 +74,7 @@ for f in sorted(os.listdir(SRC)):
     slug = f[:-5]
     for k, v in EXTRA.get(slug, {}).items(): get(slug, k, v)
     h = open(os.path.join(SRC, f), encoding="utf-8").read()
-    wa = re.search(r'"wa":"(\d+)"', h).group(1)
+    wa = re.search(r'"wa":\s*"(\d+)"', h).group(1)
     url = f"https://scroll94.github.io/aktobe/{slug}/"
     h = (h.replace("{{ZV}}", open(os.path.join(SRC, "zv.css"), encoding="utf-8").read()).replace("{{COMMON_CSS}}", COMMON_CSS).replace("{{FAB}}", FAB.replace("{WA}", wa))
           .replace("{{CALC_JS}}", CALC_JS).replace("{{QR}}", qr_block(url))
@@ -84,7 +84,7 @@ for f in sorted(os.listdir(SRC)):
         "📞 ":'<svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>'}
     head, sep, tail = h.partition("<!--phone-qr-->")
     for k, v in IC.items(): head = head.replace(k, v)
-    head = re.sub("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\uFE0F\u200D]", "", head)
+    head = re.sub("[\U0001F300-\U0001FAFF\u2600-\u2604\u2606-\u27BF\u2B50\uFE0F\u200D]", "", head)
     h = head + sep + tail
     assert "{{" not in h, slug
     open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8").write(h)

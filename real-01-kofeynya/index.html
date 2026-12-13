@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Кофейня · Абилкайыр хана, 78 · Актобе</title>
+<title>Кофе-бар «Кофейня» · Абилкайыр хана, 78 · Актобе</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}a{color:inherit}button{font:inherit}
@@ -15,127 +15,115 @@ html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transfor
 .ic{width:1.05em;height:1.05em;vertical-align:-.15em;margin-right:.45em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}}
 
-:root{--bg:#0F0B08;--card:#1A1410;--tx:#F1E9DD;--hd:#EFE3D0;--mut:#9C8E7E;--mut2:#BCAE9C;--acc:#E0A15C;--onacc:#1A1008;--g1:rgba(176,98,38,.55);--g2:rgba(120,64,28,.45);--sel:#E0A15C;--self:#1A1008}
-/* общий стиль «как Zivert»: фото на весь экран, гигантское слово, тёмные секции со светящимся пятном, карточки-бенто */
-body{background:var(--bg);color:var(--tx);font:400 16px/1.6 Onest,sans-serif}
-.wrap{width:min(1320px,100% - 40px);margin:0 auto}
-.on{font-family:Onest,sans-serif;font-weight:500;letter-spacing:-.045em;line-height:1;margin:0}
-.lab{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-bottom:22px}.lab svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.6}
-header{position:absolute;top:36px;left:0;right:0;z-index:30}
-.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:90px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px Onest;letter-spacing:-.03em;color:#fff}
-.logo i{width:26px;height:26px;border-radius:8px;background:var(--acc);display:block}
-.nl{display:flex;gap:28px}.nl a{color:#fff;text-decoration:none;font-size:15px;font-weight:500;opacity:.9}.nl a:hover{opacity:1}
-.nav .r{justify-self:end}
-.pill{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 24px;border-radius:99px;background:rgba(20,20,20,.55);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);color:#fff;text-decoration:none;font-weight:500;cursor:pointer;transition:background .3s,transform .3s}
-.pill:hover{background:rgba(255,255,255,.14)}.pill svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
-.pill.a{background:var(--acc);border-color:var(--acc);color:var(--onacc)}.pill.a:hover{filter:brightness(1.08)}
-.hero{position:relative;height:calc(100svh - 36px);min-height:600px;overflow:hidden;color:#fff}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:hz 2.4s cubic-bezier(.16,1,.3,1) forwards}
+:root{--bg:#110C09;--card:#1B1410;--card2:#251C16;--alt:#0C0806;--tx:#F3EADF;--hd:#FBF3E8;--mut:#A3958A;--mut2:#CDBFB1;--acc:#E39B4A;--onacc:#1B1006;--accsoft:rgba(227,155,74,.14);--ctabg:#24170E;--sel:#E39B4A;--self:#1B1006;--line:rgba(255,255,255,.09);--b2bg:rgba(255,255,255,.06);--b2tx:#fff;--barbg:rgba(16,16,18,.82);--bartx:#fff;--barmut:rgba(255,255,255,.5)}
+/* продающий стиль по сайтам клиентов Zivert (AUTO PROFI, AutoExpert02, TAMSHY) */
+body{background:var(--bg);color:var(--tx);font:400 16px/1.6 Manrope,sans-serif}
+.wrap{width:min(1240px,100% - 40px);margin:0 auto}
+h1,h2,h3{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;color:var(--hd)}
+.ac{color:var(--acc)}
+.bar{position:sticky;top:12px;z-index:50;margin:12px auto 0;width:min(1240px,100% - 24px);background:var(--barbg);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px -28px rgba(0,0,0,.5);backdrop-filter:blur(12px)}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px;padding:0 10px 0 22px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}.logo b{font:800 20px Manrope;letter-spacing:-.03em;color:var(--bartx)}.logo b i{font-style:normal;color:var(--acc)}.logo small{font:700 9px Manrope;letter-spacing:.3em;color:var(--barmut);margin-top:4px}
+.nl{display:flex;gap:26px}.nl a{text-decoration:none;font-weight:600;font-size:15px;color:var(--bartx);opacity:.85}.nl a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:14px;background:var(--acc);color:var(--onacc);font:700 15px Manrope;text-decoration:none;border:0;cursor:pointer;box-shadow:0 14px 30px -16px var(--acc);transition:transform .25s,filter .25s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn svg,.btn2 svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.btn2{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px;border-radius:14px;background:var(--b2bg);color:var(--b2tx);border:1px solid var(--line);font:700 15px Manrope;text-decoration:none;transition:background .25s}
+.btn2:hover{background:var(--card2)}
+.bar .btn{height:50px}
+.lab{display:flex;align-items:center;gap:12px;font:800 12px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-bottom:20px}.lab::before{content:"";width:30px;height:2px;background:var(--acc)}
+/* hero: тёмный на фото */
+.hero{position:relative;margin-top:-82px;padding:170px 0 60px;min-height:min(100svh,860px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero.dk>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:hz 2.4s cubic-bezier(.16,1,.3,1) forwards}
 @keyframes hz{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 35%,rgba(0,0,0,.25) 60%,var(--bg) 100%)}
-.giant{position:absolute;z-index:2;left:0;right:0;top:50%;transform:translateY(-58%);text-align:center}
-.giant small{display:block;font-size:15px;opacity:.85;margin-bottom:6px}
-.giant h1{font:700 clamp(64px,15vw,250px)/.85 Unbounded,sans-serif;letter-spacing:-.04em;text-transform:uppercase;margin:0;color:#F3EFE8;opacity:0;transform:translateY(40px);animation:gu 1.4s .15s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes gu{to{opacity:1;transform:none}}
-.hb{position:absolute;z-index:2;left:0;right:0;bottom:44px}.hb .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px}
-.hb p{margin:0;font-size:clamp(17px,1.6vw,22px);line-height:1.35;font-weight:500;max-width:420px}
-.hb .r{justify-self:end;text-align:right;font-size:14px;line-height:1.5}.hb .r b{display:block;font-weight:600;font-size:15px}
-.glow{position:relative;overflow:hidden}
-.glow::before{content:"";position:absolute;inset:-20% -10%;background:radial-gradient(38% 45% at 30% 55%,var(--g1),transparent 70%),radial-gradient(30% 40% at 75% 40%,var(--g2),transparent 70%);filter:blur(40px);opacity:.9;pointer-events:none;animation:dr 18s ease-in-out infinite alternate}
-@keyframes dr{to{transform:translate(4%,-3%) scale(1.06)}}
-.glow::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;pointer-events:none}
-.glow>*{position:relative;z-index:1}
-section{padding:120px 0}
-.intro{display:grid;grid-template-columns:1.4fr .6fr;gap:60px;align-items:end}
-.intro h2{font-size:clamp(46px,6.2vw,96px);color:var(--hd)}
-.intro p{color:var(--mut2);font-size:17px;margin:0 0 26px}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:70px}
-.cd{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:30px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:300px;transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .3s}
-.cd:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.16)}
-.c3{grid-column:span 3}.c2{grid-column:span 2}.c4{grid-column:span 4}.c6{grid-column:span 6}
-.cd h3{font:500 clamp(26px,2.4vw,36px)/1.05 Onest;letter-spacing:-.04em;margin:0 0 10px;color:var(--hd)}
-.cd p{margin:0;color:var(--mut2);font-size:15px;max-width:440px}
-.cd .k{font-size:13px;color:var(--mut);margin-bottom:8px}
-.cd.ph{padding:0;min-height:380px}.cd.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}.cd.ph:hover img{transform:scale(1.05)}
-.cd.ph .t{position:relative;padding:30px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}.cd.ph .t h3,.cd.ph .t p{color:#fff}
-.num{font:500 clamp(80px,9vw,150px)/.85 Onest;letter-spacing:-.06em;color:var(--hd)}
-.ast{position:absolute;top:28px;right:28px;width:26px;height:26px;stroke:var(--mut2);stroke-width:1.4}
-.ord{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;margin-top:60px}
-#cOpts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.chip{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--tx);cursor:pointer;text-align:left;font:500 16px Onest;transition:background .25s,border-color .25s}
-.chip small{color:var(--mut2);font-size:14px}.chip:hover{border-color:rgba(255,255,255,.22)}
-.chip.on{background:var(--acc);border-color:var(--acc);color:var(--onacc)}.chip.on small{color:var(--onacc);opacity:.8}
-#cTimes{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.slot{height:42px;padding:0 16px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:none;color:var(--tx);cursor:pointer;font:500 14px Onest}.slot.on{background:#fff;color:#111}
-.sum{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:28px;align-self:start;position:sticky;top:20px}
-#cTot{font:500 52px/1 Onest;letter-spacing:-.05em;margin:8px 0 18px;color:var(--hd)}
-#cList{list-style:none;padding:0;margin:0 0 18px;font-size:14px;color:var(--mut2)}#cList li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)}
-.sum input,.sum select{width:100%;height:52px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.25);color:var(--tx);padding:0 16px;font:inherit;margin-bottom:10px}
-.sum .pill{width:100%;justify-content:center}
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px}
-.revs figure{margin:0;background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
-.revs blockquote{margin:0;font:500 20px/1.4 Onest;letter-spacing:-.02em;color:var(--hd)}.revs figcaption{font-size:14px;color:var(--mut)}
-.st{color:#F5B83D;letter-spacing:3px;font-size:14px}
-.find{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.find .cd{min-height:440px}
-.map{border-radius:28px;overflow:hidden;min-height:440px;border:1px solid rgba(255,255,255,.08)}.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.85) invert(.9) contrast(.9)}
-footer{padding:40px 0 120px;color:var(--mut);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.hero.dk::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg) 8%,rgba(0,0,0,.55) 52%,rgba(0,0,0,.15)),linear-gradient(0deg,var(--bg),transparent 35%)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(42px,6.2vw,92px);text-transform:uppercase;max-width:820px}
+.hero.lt h1{text-transform:none;font-size:clamp(40px,5.2vw,76px)}
+.hero .sub{font-size:clamp(17px,1.4vw,19px);color:var(--mut2);max-width:520px;margin:22px 0 30px}
+.hbt{display:flex;gap:12px;flex-wrap:wrap}.note{font-size:14px;color:var(--mut);margin-top:16px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(30px);animation:hw 1s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes hw{to{opacity:1;transform:none}}
+/* hero: светлый с фото справа */
+.hero.lt{min-height:auto;padding:150px 0 0;background:var(--herobg)}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.pros{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}.pros li{display:flex;align-items:center;gap:14px;font-weight:600}
+.pros i{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:var(--card);display:grid;place-items:center;box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}.pros svg{width:20px;height:20px;stroke:var(--acc);fill:none;stroke-width:2}
+.hpic{position:relative;border-radius:30px 30px 0 0;overflow:hidden;aspect-ratio:4/4.4;align-self:end}.hpic img{width:100%;height:100%;object-fit:cover}
+.rate{position:absolute;left:18px;top:18px;background:var(--card);color:var(--hd);border-radius:16px;padding:12px 16px;font-size:13px;box-shadow:0 16px 30px -18px rgba(0,0,0,.4)}.rate b{display:block;font:800 22px Manrope}.rate .st{color:#F4B400;letter-spacing:2px}
+.info{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 50px -30px rgba(0,0,0,.45);margin-top:-46px}
+.hero.dk+.infow .info{margin-top:0}
+.info div{display:flex;align-items:center;gap:14px;padding:22px 26px;border-right:1px solid var(--line)}.info div:last-child{border:0}
+.info svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:1.8;flex:0 0 26px}.info b{display:block;font-weight:800;color:var(--hd)}.info span{font-size:14px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 28px}.stats b{display:block;font:800 clamp(34px,3.4vw,48px)/1 Manrope;letter-spacing:-.04em;color:var(--acc)}.stats span{color:var(--mut);font-size:14px}
+section{padding:110px 0}
+.sh{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;margin-bottom:44px}
+.sh h2{font-size:clamp(36px,4.4vw,64px)}.sh p{color:var(--mut2);margin:0}
+.alt{background:var(--alt)}
+.srv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.16,1,.3,1),box-shadow .4s}
+.sc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(0,0,0,.6)}
+.sc img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.sc .t{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sc h3{font-size:24px}.sc p{margin:0;color:var(--mut2);font-size:15px;flex:1}
+.sc .ft{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.sc .pr{font-weight:800;color:var(--hd)}
+.rd{width:46px;height:46px;border-radius:50%;background:var(--hd);display:grid;place-items:center;transition:transform .3s}.rd svg{width:18px;height:18px;stroke:var(--bg);fill:none;stroke-width:2}.sc:hover .rd{transform:rotate(-45deg);background:var(--acc)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--line);border-radius:20px;margin-top:16px}
+.steps div{display:flex;align-items:center;gap:12px;padding:18px 22px;font-weight:700;font-size:15px;color:var(--hd);border-right:1px solid var(--line)}.steps div:last-child{border:0}
+.steps i{font-style:normal;font:800 13px Manrope;color:var(--acc)}
+.ord{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+#cOpts{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.chip{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px;border-radius:16px;background:var(--card);border:1.5px solid var(--line);color:var(--tx);cursor:pointer;text-align:left;font:700 15px Manrope;transition:border-color .2s,background .2s}
+.chip small{font-weight:600;color:var(--mut)}.chip:hover{border-color:var(--mut)}
+.chip.on{border-color:var(--acc);background:var(--accsoft)}.chip.on small{color:var(--acc)}
+#cTimes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.slot{height:42px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:none;color:var(--tx);cursor:pointer;font:700 14px Manrope}.slot.on{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;align-self:start;position:sticky;top:100px}
+.sum .k{font-size:13px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+#cTot{font:800 46px/1 Manrope;letter-spacing:-.04em;margin:10px 0 16px;color:var(--hd)}
+#cList{list-style:none;padding:0;margin:0 0 16px;font-size:14px;color:var(--mut2)}#cList li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
+.sum input,.sum select{width:100%;height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--tx);padding:0 16px;font:inherit;margin-bottom:10px}
+.sum .btn{width:100%}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.revs figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.revs .st{color:#F4B400;letter-spacing:3px}.revs blockquote{margin:0;font-size:17px;font-weight:500;color:var(--hd);flex:1}
+.who{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--hd)}.who i{width:42px;height:42px;border-radius:50%;background:var(--accsoft);color:var(--acc);display:grid;place-items:center;font-style:normal;font-weight:800}.who small{display:block;font-weight:500;color:var(--mut)}
+.cta{position:relative;border-radius:30px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:var(--ctabg);color:#fff}
+.cta .t{padding:56px}.cta h2{color:#fff;font-size:clamp(34px,3.8vw,56px);margin-bottom:22px}.cta p{margin:8px 0;font-size:17px;opacity:.9}.cta .hbt{margin-top:26px}
+.cta iframe{width:100%;height:100%;min-height:420px;border:0}
+footer{padding:36px 0 120px;color:var(--mut);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mbar{display:none}
 @media(max-width:900px){
- .nl{display:none}.nav{grid-template-columns:1fr auto}.giant h1{font-size:16vw}
- .hb .wrap{grid-template-columns:1fr;gap:16px}.hb .r{justify-self:start;text-align:left}
- section{padding:80px 0}.intro,.ord,.find{grid-template-columns:1fr}.intro{gap:24px}
- .bento{grid-template-columns:1fr 1fr;margin-top:40px}.c3,.c4,.c6{grid-column:span 2}.c2{grid-column:span 1}.cd{min-height:220px;padding:22px}.cd.ph{min-height:300px}
- #cOpts{grid-template-columns:1fr}.sum{position:static}.revs{grid-template-columns:1fr}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg)}.mbar .pill{flex:1;justify-content:center}
+ .nl{display:none}.bar .btn{height:44px;padding:0 16px;font-size:14px}
+ .hero{padding:140px 0 40px;min-height:auto}.hero.dk{min-height:620px}.hero.dk::before{background:linear-gradient(0deg,var(--bg) 20%,rgba(0,0,0,.5) 70%,rgba(0,0,0,.35))}
+ .hgrid{grid-template-columns:1fr}.hpic{border-radius:24px;aspect-ratio:4/3.4;margin-bottom:60px}
+ .info,.stats{grid-template-columns:1fr}.info div{border-right:0;border-bottom:1px solid var(--line);padding:16px 20px}
+ section{padding:70px 0}.sh{grid-template-columns:1fr;gap:14px}.srv,.revs,.ord,.cta{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+ #cOpts{grid-template-columns:1fr}.sum{position:static}.cta .t{padding:34px 22px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}.mbar .btn{flex:1}
 }
 
 </style></head><body>
 <div class="demo">Сайт-пример от веб-студии ESPADA. Цены условные, отзывы настоящие (Google Карты) — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
-<header><div class="wrap nav"><a class="logo" href="#"><i></i>Кофейня</a><nav class="nl"><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#rev">Отзывы</a><a href="#find">Адрес</a></nav><a class="pill r" href="#menu">Заказать</a></div></header>
-
-<section class="hero" style="padding:0">
- <img src="img/p3.jpg" alt="Зал кофе-бара «Кофейня»" fetchpriority="high">
- <div class="giant"><small>Кофе-бар на Абилкайыр хана, 78</small><h1>Кофейня</h1></div>
- <div class="hb"><div class="wrap"><p>Кофе, десерты и завтраки. Каждый день с 9:00 до полуночи.</p>
-  <a class="pill" href="#menu">Смотреть меню <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-  <div class="r"><b>4.6 на Google Картах</b>1057 отзывов</div></div></div>
-</section>
-
-<section id="about" class="glow"><div class="wrap">
- <div class="intro"><div><div class="lab"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg>Кофейня, Актобе</div><h2 class="on rv">Вечером мест мало.<br>Закажите заранее.</h2></div>
-  <div class="rv"><p>Отправьте заказ в WhatsApp, и бариста начнёт готовить. Вы заходите и забираете — без очереди у стойки.</p><a class="pill a" href="#menu">Собрать заказ <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
- <div class="bento">
-  <div class="cd ph c3 rv"><img src="img/g1.jpg" alt="" loading="lazy"><div class="t"><div class="k">Кофе</div><h3>Капучино, раф, латте.</h3><p>Классика и авторские напитки.</p></div></div>
-  <div class="cd ph c3 rv"><img src="img/p2.jpg" alt="" loading="lazy"><div class="t"><div class="k">Десерты</div><h3>Гости хвалят их больше всего.</h3><p>Чизкейки, торты, выпечка.</p></div></div>
-  <div class="cd c2 rv"><svg class="ast" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg><div class="num">1057</div><p style="margin-top:14px">отзывов на Google Картах</p></div>
-  <div class="cd c2 rv"><div class="k">Часы</div><h3>9:00 — 00:00</h3><p>Каждый день, без выходных.</p></div>
-  <div class="cd ph c2 rv"><img src="img/g3.jpg" alt="" loading="lazy"><div class="t"><div class="k">С утра</div><h3>Завтраки</h3></div></div>
- </div>
-</div></section>
-
-<section id="menu" style="padding-top:40px"><div class="wrap">
- <div class="intro"><h2 class="on">Меню</h2><p>Отметьте позиции — сумма посчитается сама.</p></div>
- <div class="ord"><div id="cOpts"></div>
-  <div class="sum"><div style="color:var(--mut);font-size:13px">Ваш заказ</div><div id="cTot">0 ₸</div><ul id="cList"></ul><input id="cName" placeholder="Имя"><select id="cDay"></select><button class="pill a" id="cSend" type="button">Отправить бариста</button></div></div>
-</div></section>
-
-<section id="rev" class="glow"><div class="wrap">
- <div class="intro"><h2 class="on rv">Пишут гости.</h2><p class="rv">Из 1057 отзывов на Google Картах.</p></div>
- <div class="revs">
-  <figure class="rv"><div class="st"></div><blockquote>«Лучшая кофейня в городе. Без вариантов.»</blockquote><figcaption>Азизбек Аманбаев</figcaption></figure>
-  <figure class="rv"><div class="st"></div><blockquote>«Очень уютное место, одно из моих любимых. Вкусная еда и отличные десерты. Прихожу часто.»</blockquote><figcaption>Mig Mca</figcaption></figure>
-  <figure class="rv"><div class="st"></div><blockquote>«Отличная еда, внимательный персонал. Зайдите, если вы в Актобе, — в любое время дня.»</blockquote><figcaption>Joseph Quinlan</figcaption></figure>
- </div></div></section>
-
-<section id="find" style="padding-top:40px"><div class="wrap find">
- <div class="cd rv"><div class="k">Адрес</div><h3 style="font-size:clamp(34px,3.6vw,54px)">Абилкайыр хана, 78</h3><p><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Актобе · <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9:00–00:00</p><p style="margin:8px 0 24px"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+77132414430">+7 7132 41-44-30</a></p><a class="pill a" href="#menu" style="align-self:flex-start">Заказать навынос</a></div>
- <div class="map rv"><iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2874534,57.1731445&z=16&output=embed"></iframe></div>
-</div></section>
-<footer><div class="wrap"><span>© 2026 Кофе-бар «Кофейня»</span><span>Актобе</span></div></footer>
-<div class="mbar"><a class="pill a" href="#menu">Заказать навынос</a></div>
+<header class="bar"><div class="in"><a class="logo" href="#"><b>КОФЕ<i>ЙНЯ</i></b><small>КОФЕ-БАР · АКТОБЕ</small></a><nav class="nl"><a href="#srv">Услуги</a><a href="#calc">Цены</a><a href="#rev">Отзывы</a><a href="#cnt">Контакты</a></nav><a class="btn" href="#calc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Заказать</a></div></header>
+<section class="hero dk" style="padding-bottom:60px"><img src="img/g1.jpg" alt="Кофе в «Кофейне»" fetchpriority="high">
+ <div class="wrap"><div class="lab">Кофе-бар в Актобе</div><h1><span class="w" style="animation-delay:0.10s">Кофе,</span> <span class="w" style="animation-delay:0.17s">десерты</span> <span class="w" style="animation-delay:0.24s">и</span> <span class="w" style="animation-delay:0.31s">завтраки</span> <span class="w" style="animation-delay:0.38s"><span class="ac">до</span> <span class="w" style="animation-delay:0.45s">полуночи</span></span></h1><p class="sub">Абилкайыр хана, 78. Вечером свободных столов мало — отправьте заказ в WhatsApp и заберите готовым.</p>
+ <div class="hbt"><a class="btn" href="#calc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Заказать навынос</a><a class="btn2" href="https://wa.me/77132414430" target="_blank"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2 3.8 4 4.4l1.2-1.2 2 .8c-.2 1.3-1.4 2-2.6 1.8-3-.5-5.6-3-6.1-6.1C7.3 8 8 6.9 9.3 6.7l.8 2z"/></svg>Написать в WhatsApp</a></div><p class="note">Открыты каждый день с 9:00 до 00:00</p></div></section>
+<div class="wrap infow"><div class="info"><div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p style="margin:0"><b>9:00 – 00:00</b><span>каждый день</span></p></div><div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p style="margin:0"><b>Абилкайыр хана, 78</b><span>центр Актобе</span></p></div><div><svg viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg><p style="margin:0"><b>Навынос</b><span>без очереди у стойки</span></p></div></div>
+<div class="stats"><div class="rv"><b>1057</b><span>отзывов на Google Картах</span></div><div class="rv"><b>4.6</b><span>средняя оценка гостей</span></div><div class="rv"><b>15 часов</b><span>работаем каждый день</span></div></div></div>
+<section id="srv"><div class="wrap"><div class="sh"><div><div class="lab">Меню</div><h2 class="rv">Что у нас <span class="ac">берут чаще всего</span></h2></div><p class="rv">Кофе и десерты, которые гости хвалят в отзывах.</p></div>
+ <div class="srv"><a class="sc rv" href="#calc" style="text-decoration:none"><img src="img/g2.jpg" alt="" loading="lazy"><div class="t"><h3>Кофе</h3><p>Капучино, раф, латте, американо. Классика и авторские напитки.</p><div class="ft"><span class="pr">от 900 ₸</span><span class="rd"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="sc rv" href="#calc" style="text-decoration:none"><img src="img/p2.jpg" alt="" loading="lazy"><div class="t"><h3>Десерты</h3><p>Чизкейки и торты — их хвалят больше всего.</p><div class="ft"><span class="pr">от 1 900 ₸</span><span class="rd"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a><a class="sc rv" href="#calc" style="text-decoration:none"><img src="img/g3.jpg" alt="" loading="lazy"><div class="t"><h3>Завтраки</h3><p>С 9 утра: выпечка, круассаны, завтрак дня.</p><div class="ft"><span class="pr">от 1 100 ₸</span><span class="rd"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div><div class="steps rv"><div><i>01</i>Выберите позиции</div><div><i>02</i>Отправьте в WhatsApp</div><div><i>03</i>Бариста готовит</div><div><i>04</i>Заберите готовым</div></div></div></section>
+<section id="calc" class="alt"><div class="wrap"><div class="sh"><div><div class="lab">Цены</div><h2>Соберите заказ</h2></div><p>Отметьте позиции — сумма посчитается сама.</p></div>
+ <div class="ord"><div id="cOpts"></div><div class="sum"><div class="k">Ваш заказ</div><div id="cTot">0 ₸</div><ul id="cList"></ul><input id="cName" placeholder="Ваше имя"><select id="cDay"></select><button class="btn" id="cSend" type="button"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2 3.8 4 4.4l1.2-1.2 2 .8c-.2 1.3-1.4 2-2.6 1.8-3-.5-5.6-3-6.1-6.1C7.3 8 8 6.9 9.3 6.7l.8 2z"/></svg>Отправить бариста</button></div></div></div></section>
+<section id="rev"><div class="wrap"><div class="sh"><div><div class="lab">Отзывы</div><h2 class="rv">1057 отзывов на картах</h2></div><p class="rv">Несколько из них.</p></div><div class="revs"><figure class="rv"><div class="st">★★★★★</div><blockquote>«Лучшая кофейня в городе. Без вариантов.»</blockquote><div class="who"><i>А</i><span>Азизбек Аманбаев<small>Google Карты</small></span></div></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>«Очень уютное место, одно из моих любимых. Вкусная еда и отличные десерты. Прихожу часто.»</blockquote><div class="who"><i>M</i><span>Mig Mca<small>Google Карты</small></span></div></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>«Отличная еда, внимательный персонал. Зайдите, если вы в Актобе, — в любое время дня.»</blockquote><div class="who"><i>J</i><span>Joseph Quinlan<small>Google Карты</small></span></div></figure></div></div></section>
+<section id="cnt" style="padding-top:0"><div class="wrap"><div class="cta rv"><div class="t"><h2>Заходите или закажите заранее</h2>
+ <p><svg class='ic' viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> пр. Абилкайыр хана, 78, Актобе</p><p><svg class='ic' viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> каждый день 9:00–00:00</p><p><svg class='ic' viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> <a href="tel:+77132414430">+7 7132 41-44-30</a></p>
+ <div class="hbt"><a class="btn" href="#calc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Заказать навынос</a><a class="btn2" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)" href="https://wa.me/77132414430" target="_blank"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2 3.8 4 4.4l1.2-1.2 2 .8c-.2 1.3-1.4 2-2.6 1.8-3-.5-5.6-3-6.1-6.1C7.3 8 8 6.9 9.3 6.7l.8 2z"/></svg>WhatsApp</a></div></div>
+ <iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2874534,57.1731445&z=16&output=embed"></iframe></div></div></section>
+<footer><div class="wrap"><span>© 2026 Кофейня</span><span>Актобе</span></div></footer>
+<div class="mbar"><a class="btn" href="#calc">Заказать навынос</a></div>
 <a class="fab" href="https://wa.me/77132414430" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
-<script type="application/json" id="cData">{"name":"Кофейня","wa":"77132414430","ask":"Хочу заказать","fallback":"Хочу сделать заказ.","items":[["Американо",900],["Капучино",1300],["Раф",1600],["Латте",1400],["Чай в чайнике",1500],["Чизкейк",1900],["Круассан",1100],["Завтрак",2900]]}</script>
+<script type="application/json" id="cData">{"name": "Кофейня", "wa": "77132414430", "ask": "Хочу заказать", "fallback": "Хочу сделать заказ.", "items": [["Американо", 900], ["Капучино", 1300], ["Раф", 1600], ["Латте", 1400], ["Чай в чайнике", 1500], ["Чизкейк", 1900], ["Круассан", 1100], ["Завтрак", 2900]]}</script>
 <script>
 document.documentElement.classList.add('js');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
