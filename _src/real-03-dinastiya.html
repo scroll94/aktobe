@@ -1,106 +1,96 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Династия мастеров · beauty studio · Актобе</title>
+<title>Династия мастеров · Маметовой, 21 · Актобе</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Marck+Script&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{{COMMON_CSS}}
-:root{--bg:#EFEBFF;--ink:#16122B;--v:#5636E8;--sel:#5636E8;--self:#fff;--pink:#FF7AB8;--lime:#DFFF6B}
-body{background:#fff;color:var(--ink);font:400 16px/1.6 "Golos Text",sans-serif}
-.sy{font-family:Unbounded,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:.95;margin:0}
-.wrap{width:min(1240px,100% - 32px);margin:0 auto}
-.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(12px)}
-nav{display:flex;justify-content:space-between;align-items:center;height:70px}
-.logo{font:800 20px Unbounded;text-decoration:none}.logo span{color:var(--v)}
-.nl{display:flex;gap:6px;background:var(--bg);padding:5px;border-radius:99px}.nl a{text-decoration:none;padding:8px 16px;border-radius:99px;font-weight:500;font-size:14px}.nl a:hover{background:#fff}
-.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 24px;border-radius:16px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer}
-.b.v{background:var(--v)}.b.l{background:var(--lime);color:var(--ink)}
-.bento{display:grid;grid-template-columns:1.25fr .75fr .75fr;grid-template-rows:auto 260px;gap:14px;margin-top:10px}
-.t1{grid-row:1/3;background:var(--bg);border-radius:32px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.t1 h1{font-size:clamp(40px,5.4vw,82px)}.t1 h1 em{font-style:normal;color:var(--v)}
-.t1 p{font-size:18px;max-width:440px;margin:22px 0 28px}
-.t1 .row{display:flex;gap:10px;flex-wrap:wrap}
-.blob{position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:var(--pink);filter:blur(60px);opacity:.55}
-.t2{grid-column:2/4;border-radius:32px;overflow:hidden;min-height:330px;position:relative}.t2 img{width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px}
-.t3{background:var(--ink);color:#fff;border-radius:32px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-.t3 b{font:800 64px Unbounded;color:var(--lime);line-height:1}
-.t4{background:var(--lime);border-radius:32px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-.t4 b{font:800 30px/1 Unbounded}
-
-
-
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:90px 0}
-.h2{font-size:clamp(40px,5vw,76px)}
-.srv{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.srv>div{border-radius:28px;padding:26px;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .3s}
-.srv>div:hover{transform:translateY(-6px) rotate(-1deg)}
-.srv>div:nth-child(1){background:#FFE1EF}.srv>div:nth-child(2){background:var(--bg)}.srv>div:nth-child(3){background:#E2F7FF}.srv>div:nth-child(4){background:var(--ink);color:#fff}
-.srv i{font-style:normal;font-size:44px}.srv h3{font:800 30px Unbounded;margin:0 0 6px}.srv p{margin:0;opacity:.75;font-size:15px}
-.bk{background:var(--ink);color:#fff;border-radius:40px;padding:56px clamp(20px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.step{display:flex;align-items:center;gap:12px;font:800 15px Unbounded;letter-spacing:.06em;text-transform:uppercase;margin:0 0 14px;color:var(--lime)}
-.step b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lime);color:var(--ink)}
-#cOpts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
-.chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px 18px;border-radius:18px;border:1.5px solid rgba(255,255,255,.18);background:transparent;color:#fff;cursor:pointer;font-weight:700;text-align:left;transition:.2s}
-.chip small{color:rgba(255,255,255,.6);font-weight:500}.chip.on{background:var(--v);border-color:var(--v)}.chip.on small{color:#fff}
-#cTimes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}
-.slot{height:46px;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:none;color:#fff;font-weight:700;cursor:pointer}.slot.on{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-.bk input,.bk select{width:100%;height:52px;border-radius:14px;border:0;padding:0 14px;font:inherit;margin-bottom:10px}
-.sum{background:#231E3D;border-radius:24px;padding:24px;margin-top:8px}.sum .x{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}#cTot{font:800 38px Unbounded;color:var(--lime)}
-.sum .b{width:100%}
-.rv3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.rv3 figure{margin:0;background:var(--bg);border-radius:28px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
-.rv3 blockquote{margin:0;font-size:17px;font-weight:500}.av{display:flex;align-items:center;gap:12px;font-weight:700}.av span{width:42px;height:42px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font-family:Unbounded}
-.addr{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}
-.ac{background:var(--v);color:#fff;border-radius:32px;padding:44px}.ac p{margin:8px 0;font-size:17px}
-.mp{border-radius:32px;overflow:hidden;min-height:380px}.mp iframe{width:100%;height:100%;min-height:380px;border:0}
-.park{background:var(--lime);color:var(--ink);border-radius:16px;padding:14px 16px;margin-top:20px;font-size:15px}
-footer{padding:40px 0 120px;text-align:center;font-size:14px;opacity:.6}
+:root{--bg:#ECE6E3;--ink:#2B2422;--co:#D4463A;--cot:#A9372A;--mut:#6E625D;--sel:#E8594A;--self:#fff}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 "Golos Text",sans-serif}
+.p{font-family:Prata,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:-.005em}
+.sig{font:400 1em "Marck Script",cursive;color:var(--co)}
+.wrap{width:min(1240px,100% - 40px);margin:0 auto}
+.nav{display:flex;justify-content:space-between;align-items:center;height:84px}
+.logo{font:400 30px "Marck Script";color:var(--co);text-decoration:none}
+.nl{display:flex;gap:34px}.nl a{text-decoration:none;font-size:15px}
+.ul{color:var(--cot)!important;font-weight:600;text-decoration:underline!important;text-decoration-thickness:1.5px!important;text-underline-offset:6px}
+.hero{position:relative;height:calc(100svh - 120px);min-height:560px;display:grid;place-items:center;overflow:hidden}
+.blob{position:absolute;width:min(380px,48vw);top:4%;left:50%;transform:translateX(-10%);fill:var(--co)}
+.dots{position:absolute;top:10%;left:calc(50% + 150px);width:80px;fill:var(--ink);opacity:.5}
+.pic{position:relative;width:min(380px,62vw);aspect-ratio:4/5;overflow:hidden;z-index:1}
+.pic img{width:100%;height:100%;object-fit:cover}
+.line{position:absolute;z-index:2;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:center;gap:clamp(140px,30vw,420px);color:var(--ink);font-size:clamp(26px,3.4vw,52px);pointer-events:none}
+.line span{opacity:0;animation:l 1.3s cubic-bezier(.16,1,.3,1) .3s forwards}.line span:first-child{transform:translateX(-80px)}.line span:last-child{transform:translateX(80px)}
+@keyframes l{to{opacity:1;transform:none}}
+.line .dash{position:absolute;left:calc(50% - 60px);width:120px;top:50%;height:1.5px;background:#fff;z-index:3;opacity:0;animation:l 1s .9s forwards}
+.hs{position:absolute;z-index:3;font-size:clamp(46px,5vw,72px);bottom:12%;left:calc(50% - 250px);transform:rotate(-8deg)}
+.under{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:10px 0 60px}
+.under h1{font-size:clamp(26px,2.6vw,38px);max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 30px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;border:0;cursor:pointer;transition:background .3s}
+.btn:hover{background:var(--cot)}
+section{padding:120px 0}
+.srv{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(43,36,34,.2)}
+.srv div{padding:30px 24px 30px 0}.srv h3{font:400 30px Prata;margin:0 0 8px}.srv p{margin:0;color:var(--mut);font-size:15px}
+.bk{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.bk h2{font-size:clamp(40px,5vw,76px)}.bk .lead{color:var(--mut);margin:22px 0 0;max-width:340px}
+.lbl{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:0 0 14px;color:var(--mut)}
+#cOpts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:34px}
+.chip{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;border-radius:16px;border:1px solid rgba(43,36,34,.18);background:#F6F2F0;cursor:pointer;text-align:left;font:500 16px "Golos Text";color:var(--ink);transition:.2s}
+.chip small{color:var(--mut)}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on small{color:#E9B4AC}
+#cTimes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:34px}
+.slot{height:50px;border-radius:14px;border:1px solid rgba(43,36,34,.18);background:none;cursor:pointer;font:600 15px "Golos Text";color:var(--ink)}.slot.on{background:var(--co);border-color:var(--co);color:#fff}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.who input,.who select{height:54px;border-radius:14px;border:1px solid rgba(43,36,34,.18);background:#F6F2F0;padding:0 16px;font:inherit;color:var(--ink)}
+.sum{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:20px;flex-wrap:wrap}#cTot{font:400 40px Prata}
+.rv3{display:grid;grid-template-columns:1.3fr 1fr;gap:70px;align-items:center}
+.rv3 img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.q blockquote{margin:0 0 16px;font:400 clamp(22px,2.2vw,30px)/1.4 Prata}.q cite{font-style:normal;font-weight:600;color:var(--cot)}
+.q2{margin-top:40px;padding-top:30px;border-top:1px solid rgba(43,36,34,.2)}.q2 blockquote{font-size:18px}
+.adr{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#F6F2F0}
+.adr .t{padding:64px}.adr h2{font-size:clamp(36px,4vw,60px);margin-bottom:24px}.adr p{margin:6px 0;font-size:17px}
+.adr iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.85)}
+footer{padding:40px 0 120px;color:var(--mut);font-size:14px}
 .mbar{display:none}
 @media(max-width:900px){
- .nl{display:none}.bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}.t1{grid-column:1/3;grid-row:auto;padding:30px}.t2{grid-column:1/3;min-height:260px;order:-1}
- .t3 b{font-size:44px}section{padding:60px 0}
- .srv{grid-template-columns:1fr 1fr}.srv>div{min-height:190px;padding:20px}.srv h3{font-size:22px}
- .bk,.addr{grid-template-columns:1fr}.bk{border-radius:28px;padding:30px 18px}.rv3{grid-template-columns:1fr}.ac{padding:30px}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #eee}.mbar .b{flex:1}
+ .nl a:not(.ul){display:none}.hero{height:auto;padding:30px 0 40px}.line{font-size:24px;gap:52vw}.line .dash{display:none}.hs{left:6%;bottom:6%}
+ .under{flex-direction:column;align-items:flex-start}section{padding:80px 0}
+ .srv{grid-template-columns:1fr 1fr}.bk,.rv3,.adr{grid-template-columns:1fr}.bk{gap:30px}#cOpts{grid-template-columns:1fr}.who{grid-template-columns:1fr}.adr .t{padding:40px 22px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg)}.mbar .btn{flex:1}
 }
 </style></head><body>
 {{DEMO}}
-<div class="top"><div class="wrap"><nav><a class="logo" href="#">Династия<span>●</span>мастеров</a><div class="nl"><a href="#srv">Услуги</a><a href="#book">Запись</a><a href="#rev">Отзывы</a><a href="#addr">Адрес</a></div><a class="b v" href="#book">Записаться</a></nav></div></div>
-<header class="wrap bento">
- <div class="t1"><div class="blob"></div><div><h1 class="sy">Маникюр и брови <em>без очереди</em></h1>
-  <p>У нас бывает так много гостей, что не хватает кресел. Запишитесь онлайн на точное время — и проходите сразу к мастеру.</p></div>
-  <div class="row"><a class="b v" href="#book">Выбрать время →</a><a class="b l" href="#srv">Услуги и цены</a></div></div>
- <div class="t2"><img src="img/hero.jpg" alt="Маникюр в студии «Династия мастеров»" fetchpriority="high"><div class="tag">💅 ул. Маметовой, 21</div></div>
- <div class="t3"><span>оценка на Google Картах</span><b>4.5★</b><span>108 отзывов</span></div>
- <div class="t4"><span>Онлайн-запись</span><b>Запись за 30 секунд</b><span>услуга → день → время</span></div>
-</header>
+<div class="wrap nav"><a class="logo" href="#">Династия мастеров</a><div class="nl"><a href="#srv">Услуги</a><a href="#rev">Отзывы</a><a href="#adr">Адрес</a><a class="ul" href="#book">Записаться</a></div></div>
+<div class="wrap">
+ <div class="hero">
+  <svg class="blob" viewBox="0 0 200 120" aria-hidden="true"><path d="M30 60C10 30 50 5 100 12s90 20 80 55-60 50-100 40S50 90 30 60z"/></svg>
+  <svg class="dots" viewBox="0 0 40 40" aria-hidden="true"><circle cx="4" cy="4" r="2"/><circle cx="16" cy="4" r="2"/><circle cx="28" cy="4" r="2"/><circle cx="4" cy="16" r="2"/><circle cx="16" cy="16" r="2"/><circle cx="28" cy="16" r="2"/><circle cx="4" cy="28" r="2"/><circle cx="16" cy="28" r="2"/></svg>
+  <div class="pic"><img src="img/p2.jpg" alt="Маникюр в студии «Династия мастеров»" fetchpriority="high"></div>
+  <div class="line p" aria-hidden="true"><span>Запишитесь на время</span><i class="dash"></i><span>и не ждите в холле</span></div>
+  <span class="sig hs" aria-hidden="true">Династия</span>
+ </div>
+ <div class="under"><h1 class="p">Маникюр. Педикюр. Брови. Ресницы. Маметовой, 21.</h1><a class="btn" href="#book">Выбрать время</a></div>
+</div>
 
-
-<section id="srv" style="padding-top:110px"><div class="wrap"><h2 class="sy h2 rv">Что делаем лучше всего</h2>
- <div class="srv"><div class="rv"><div><h3>Маникюр</h3><p>Классический, аппаратный, с покрытием и дизайном.</p></div></div><div class="rv"><div><h3>Брови</h3><p>Коррекция, окрашивание, ламинирование.</p></div></div><div class="rv"><div><h3>Ресницы</h3><p>Наращивание и ламинирование.</p></div></div><div class="rv"><div><h3>Педикюр</h3><p>Аппаратный педикюр с покрытием.</p></div></div></div>
-</div></section>
-
-<section id="book" style="padding-top:0"><div class="wrap"><div class="bk rv">
- <div><h2 class="sy h2" style="margin-bottom:30px">Запись онлайн</h2><p class="step"><b>1</b>Услуги</p><div id="cOpts"></div><p class="step"><b>2</b>Время</p><div id="cTimes"></div></div>
- <div><p class="step"><b>3</b>Ваши данные</p><input id="cName" placeholder="Как вас зовут"><select id="cDay"></select>
-  <div class="sum"><div class="x"><span>Стоимость</span><span id="cTot">0 ₸</span></div><button class="b l" id="cSend" type="button">Отправить запись в WhatsApp →</button></div>
-  <p style="opacity:.6;font-size:14px;margin-top:14px">Администратор подтвердит время в течение 10 минут.</p></div>
+<section id="srv" style="padding-top:40px"><div class="wrap"><div class="srv rv">
+ <div><h3>Маникюр</h3><p>Классический и аппаратный, покрытие, дизайн.</p></div><div><h3>Педикюр</h3><p>Аппаратный, с покрытием.</p></div><div><h3>Брови</h3><p>Коррекция, окрашивание, ламинирование.</p></div><div><h3>Ресницы</h3><p>Наращивание и ламинирование.</p></div>
 </div></div></section>
 
-<section id="rev" style="padding-top:0"><div class="wrap"><h2 class="sy h2 rv">108 отзывов. Вот три.</h2>
- <div class="rv3">
-  <figure class="rv"><blockquote>«Очень хороший салон. Делала маникюр и коррекцию бровей. Довольна работами мастеров. Спасибо хозяйке салона за комфортное место для релакса.»</blockquote><div class="av"><span>Б</span>Ботагоз Рахимжанова</div></figure>
-  <figure class="rv"><blockquote>«Всё круто, милая девушка на ресепшене даже поделилась стульчиком — было много ожидающих. Ну и результат работы Боты радует.»</blockquote><div class="av"><span>Ж</span>Жанна</div></figure>
-  <figure class="rv"><blockquote>«Хороший сервис. Делала коррекцию и покраску бровей. Довольна работой.»</blockquote><div class="av"><span>A</span>Aigul Karibayeva</div></figure>
- </div></div></section>
-
-<section id="addr" style="padding-top:0"><div class="wrap addr">
- <div class="ac rv"><h2 class="sy h2">Ждём в студии</h2><p>📍 ул. Маметовой, 21, Актобе</p><p>📞 <a href="tel:+77028272418">+7 702 827 24 18</a></p><div class="park">🅿 Подскажем, где удобно припарковаться — напишите перед визитом.</div></div>
- <div class="mp rv"><iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2885951,57.1959547&z=16&output=embed"></iframe></div>
+<section id="book" style="padding-top:40px"><div class="wrap bk">
+ <div><h2 class="p">Запись</h2><p class="lead">Услуга, день, время. Администратор подтвердит в WhatsApp.</p></div>
+ <div><p class="lbl">Услуги</p><div id="cOpts"></div><p class="lbl">Время</p><div id="cTimes"></div>
+  <div class="who"><input id="cName" placeholder="Ваше имя"><select id="cDay"></select></div>
+  <div class="sum"><span id="cTot">0 ₸</span><button class="btn" id="cSend" type="button">Отправить запись</button></div></div>
 </div></section>
-<footer>© 2026 Beauty studio «Династия мастеров», Актобе</footer>
-<div class="mbar"><a class="b v" href="#book">Записаться онлайн</a></div>
+
+<section id="rev" style="padding-top:40px"><div class="wrap rv3">
+ <div class="q rv"><p class="lbl">108 отзывов на картах</p><blockquote>«Очень хороший салон. Делала маникюр и коррекцию бровей, довольна работой мастеров. Спасибо хозяйке за комфортное место.»</blockquote><cite>Ботагоз Рахимжанова</cite>
+  <div class="q2"><blockquote>«Милая девушка на ресепшене даже поделилась стульчиком — было много ожидающих. Результат работы Боты радует.»</blockquote><cite>Жанна</cite></div></div>
+ <img class="rv" src="img/hero.jpg" alt="" loading="lazy">
+</div></section>
+
+<div class="wrap adr" id="adr"><div class="t"><h2 class="p">Маметовой, 21</h2><p>📍 ул. Маметовой, 21, Актобе</p><p>📞 <a href="tel:+77028272418">+7 702 827 24 18</a></p><p style="color:var(--mut)">Про парковку подскажем в WhatsApp перед визитом.</p><br><a class="btn" href="https://wa.me/77028272418" target="_blank">Написать в WhatsApp</a></div>
+ <iframe loading="lazy" title="Карта" src="https://maps.google.com/maps?q=50.2885951,57.1959547&z=16&output=embed"></iframe></div>
+<footer class="wrap">Beauty studio «Династия мастеров», Актобе, 2026</footer>
+<div class="mbar"><a class="btn" href="#book">Выбрать время</a></div>
 {{FAB}}
 <script type="application/json" id="cData">{"name":"Династия мастеров","wa":"77028272418","ask":"Хочу записаться на","fallback":"Хочу записаться.","times":["10:00","11:30","13:00","14:30","16:00","17:30","19:00","20:00"],"items":[["Маникюр с покрытием",7000],["Педикюр",9000],["Коррекция бровей",3000],["Окрашивание бровей",3000],["Ламинирование бровей",6000],["Наращивание ресниц",9000]]}</script>
 {{CALC_JS}}
